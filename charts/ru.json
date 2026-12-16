@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T00:05:46Z",
+ "generatedAt": "2026-12-16T15:10:35Z",
  "attribution": {
   "dataSource": "Open Library (Internet Archive)",
   "dataSourceURL": "https://openlibrary.org/",
@@ -245,16 +245,16 @@
      "totalPages": 139
     },
     {
-     "id": "/books/OL53638929M",
-     "title": "Повесть о двух городах",
+     "id": "/books/OL27138268M",
+     "title": "Сойка-пересмешница",
      "authors": [
-      "Ч. Диккенс"
+      "Сьюзен Коллинз"
      ],
-     "publishedDate": "1800",
+     "publishedDate": "2010",
      "description": "",
-     "isbn": "9785389011335",
-     "coverURL": "https://covers.openlibrary.org/b/id/13301713-L.jpg",
-     "totalPages": 387
+     "isbn": "9785271424557",
+     "coverURL": "https://covers.openlibrary.org/b/id/15168538-L.jpg",
+     "totalPages": 424
     },
     {
      "id": "/books/OL45119801M",
@@ -519,7 +519,7 @@
      ],
      "publishedDate": "1866",
      "description": "",
-     "isbn": "9781703766172",
+     "isbn": "9780140621808",
      "coverURL": "https://covers.openlibrary.org/b/id/9411873-L.jpg",
      "totalPages": 520
     },
@@ -994,7 +994,7 @@
      ],
      "publishedDate": "1876",
      "description": "",
-     "isbn": "9781622402557",
+     "isbn": "9788440659514",
      "coverURL": "https://covers.openlibrary.org/b/id/2560652-L.jpg",
      "totalPages": 660
     },
@@ -2189,6 +2189,18 @@
      "totalPages": 321
     },
     {
+     "id": "/books/OL53638929M",
+     "title": "Повесть о двух городах",
+     "authors": [
+      "Ч. Диккенс"
+     ],
+     "publishedDate": "1800",
+     "description": "",
+     "isbn": "9785389011335",
+     "coverURL": "https://covers.openlibrary.org/b/id/13301713-L.jpg",
+     "totalPages": 387
+    },
+    {
      "id": "/books/OL48581896M",
      "title": "Рождественские повести",
      "authors": [
@@ -2568,16 +2580,16 @@
      "totalPages": 160
     },
     {
-     "id": "/books/OL27138268M",
-     "title": "Сойка-пересмешница",
+     "id": "/books/OL36691602M",
+     "title": "Мальчик в полосатой пижаме",
      "authors": [
-      "Сьюзен Коллинз"
+      "John Boyne"
      ],
-     "publishedDate": "2010",
+     "publishedDate": "2006",
      "description": "",
-     "isbn": "9785271424557",
-     "coverURL": "https://covers.openlibrary.org/b/id/15168538-L.jpg",
-     "totalPages": 424
+     "isbn": "9785864716632",
+     "coverURL": "https://covers.openlibrary.org/b/id/12575852-L.jpg",
+     "totalPages": 216
     },
     {
      "id": "/books/OL51160254M",
@@ -2604,16 +2616,16 @@
      "totalPages": 416
     },
     {
-     "id": "/books/OL36691602M",
-     "title": "Мальчик в полосатой пижаме",
+     "id": "/books/OL30563589M",
+     "title": "Книжные странники",
      "authors": [
-      "John Boyne"
+      "Mechthild Gläser"
      ],
-     "publishedDate": "2006",
+     "publishedDate": "2015",
      "description": "",
-     "isbn": "9785864716632",
-     "coverURL": "https://covers.openlibrary.org/b/id/12575852-L.jpg",
-     "totalPages": 216
+     "isbn": "9785521151332",
+     "coverURL": "https://covers.openlibrary.org/b/id/10473072-L.jpg",
+     "totalPages": 371
     }
    ]
   },
