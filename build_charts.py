@@ -44,6 +44,7 @@ import json
 import os
 import pathlib
 import random
+import re
 import sys
 import time
 import urllib.error
@@ -69,7 +70,10 @@ BOOKS_PER_SHELF = 24
 # жанры во многом одни и те же популярные книги, и когда книга достаётся одной
 # полке, остальным нужно откуда-то брать следующую. Без глубины «Фэнтези»
 # после развода дублей осталось бы пять книг из двадцати четырёх.
-CANDIDATE_LIMIT = 150
+CANDIDATE_LIMIT = 300
+# Open Library с изданиями отдаёт сто записей за 35–40 секунд, двести пятьдесят —
+# за сто: одним запросом набор не укладывался в срок ожидания и терялся целиком.
+PAGE_SIZE = 100
 
 # Minimum gap between two requests to the same host, and the cache's lifetime.
 #
@@ -260,7 +264,34 @@ GENRES = {
 JUNK_MARKERS = (
     "фанфик", "рабочая тетрадь", "раскраска", "краткое содержание",
     "краткое изложение", "путеводитель по", "читательский дневник",
+    "russian edition", "в аренду", "аутопсихотерап",
 )
+
+
+# Сборник без имени на полке ничего не говорит.
+GENERIC_TITLES = {
+    "рассказы", "новеллы", "трагедии", "комедии", "повести", "романы", "пьесы", "сочинения",
+    "избранное", "стихотворения", "собрание сочинений", "повести и рассказы",
+}
+
+
+def is_clean_title(title: str) -> bool:
+    """Отсекает записи, которые на полке читаются как брак.
+
+    Двуязычные («Adventures of Pinocchio / Приключения Пиноккио»), нерусская
+    кириллица («Біле Ікло»), дореволюционные («Игрокъ»), сплошные прописные
+    и «Описание …» — это карточки Open Library, а не названия книг.
+    """
+    if re.search(r"[A-Za-z]{3,}", title) or "/" in title or ";" in title:
+        return False
+    if not is_russian_text(title) or re.search(r"ъ\b|ѣ", title.lower()):
+        return False
+    letters = [c for c in title if c.isalpha()]
+    if len(letters) > 3 and all(c.isupper() for c in letters):
+        return False
+    if title.strip(" .").lower() in GENERIC_TITLES:
+        return False
+    return not title.lower().startswith("описание ")
 
 
 def log(message: str) -> None:
@@ -368,6 +399,8 @@ def is_publishable(book: dict) -> bool:
     title = book.get("title", "")
     if not title or not has_cyrillic(title) or len(title) > 100:
         return False
+    if not is_clean_title(title):
+        return False
     if not book.get("authors") or not book.get("coverURL"):
         return False
     lowered = title.lower()
@@ -404,20 +437,26 @@ OPENLIBRARY_FIELDS = ",".join([
 
 
 def openlibrary_docs(query: str, sort: str | None = None, limit: int = CANDIDATE_LIMIT) -> list[dict]:
-    params = {
-        "q": query,
-        "lang": "ru",
-        "limit": limit,
-        "fields": OPENLIBRARY_FIELDS,
-    }
-    if sort:
-        params["sort"] = sort
-    url = "https://openlibrary.org/search.json?" + urllib.parse.urlencode(params)
-    try:
-        return get_json(url).get("docs") or []
-    except Exception as error:  # noqa: BLE001
-        log(f"  openlibrary error: {error}")
-        return []
+    """Страницами: не ответила одна — остаются предыдущие."""
+    docs: list[dict] = []
+    for page in range(1, (limit + PAGE_SIZE - 1) // PAGE_SIZE + 1):
+        size = min(limit, PAGE_SIZE)
+        params = {
+            "q": query, "lang": "ru", "limit": size, "page": page,
+            "fields": OPENLIBRARY_FIELDS,
+        }
+        if sort:
+            params["sort"] = sort
+        url = "https://openlibrary.org/search.json?" + urllib.parse.urlencode(params)
+        try:
+            found = get_json(url, timeout=120).get("docs") or []
+        except Exception as error:  # noqa: BLE001
+            log(f"  openlibrary error: {error}")
+            break
+        docs += found
+        if len(found) < size:
+            break
+    return docs
 
 
 def openlibrary_to_book(doc: dict) -> dict | None:
@@ -626,10 +665,10 @@ def book_key(book: dict) -> str:
 
 
 # Сколько книг в начале полки стоят на месте — верх чарта, самые читаемые.
-ANCHORED_BOOKS = 6
+ANCHORED_BOOKS = 0
 # Из скольких лучших кандидатов полка добирает остальное. Глубже — уже
 # случайные книги жанра, а не чарт; мельче — каждый день те же двадцать.
-ROTATION_POOL = 72
+ROTATION_POOL = 120
 
 
 def rotation_day() -> str:
@@ -643,7 +682,8 @@ def rotate_daily(books: list[dict], slug: str, day: str) -> list[dict]:
     Чарт Open Library сортирует по `readinglog`, накопительному счётчику за всё
     время, и от сборки к сборке почти не двигается: за десять ночей двенадцать
     полок из четырнадцати не изменились ни на одну книгу, и «Открытия»
-    читались как застывшие. Теперь первые `ANCHORED_BOOKS` остаются на месте,
+    читались как застывшие. Закреплять верх нельзя (29.12.2026): на экране
+    видны как раз первые книги. Первые `ANCHORED_BOOKS` остаются на месте,
     а остальные места полки каждый день заново тянутся из `ROTATION_POOL`
     лучших кандидатов. Перемешивание зависит только от дня и полки — все
     читатели в один день видят одно и то же, и сборка воспроизводима.
@@ -699,6 +739,9 @@ def place_across_shelves(built: dict, day: str | None = None) -> dict:
 def main() -> int:
     previous = previous_shelves()
     built = {slug: build_shelf(slug, config, previous.get(slug)) for slug, config in GENRES.items()}
+    # И вчерашние книги, взятые вместо молчащего источника, — через тот же фильтр.
+    for shelf in built.values():
+        shelf["books"] = [book for book in shelf["books"] if is_publishable(book)]
     built = place_across_shelves(built)
     # A shelf with nothing in it is left out of the feed rather than published
     # empty, and `newReleases` and `nonFiction` are left out every time: Open
