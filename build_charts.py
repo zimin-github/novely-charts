@@ -276,6 +276,14 @@ GENRES = {
 CURATED_FILE = pathlib.Path(__file__).parent / "curated_shelves.json"
 
 
+#
+# Третьим элементом `"plain"` отмечены книги, у которых каталог отдаёт вместо
+# обложки заглушку — ровный цветной фон с именем и названием. Таких держим не
+# больше трёх на полку, ради самых известных названий, и не пускаем в первые
+# `FRONT_BOOKS`: с ними полка выглядит пустой.
+FRONT_BOOKS = 6
+
+
 def curated_book(title: str, author: str) -> dict:
     digest = hashlib.sha1(f"{title}|{author}".encode("utf-8")).hexdigest()[:16]
     return {
@@ -292,10 +300,28 @@ def curated_book(title: str, author: str) -> dict:
 
 def load_curated() -> dict[str, list[dict]]:
     lists = json.loads(CURATED_FILE.read_text(encoding="utf-8"))
-    return {slug: [curated_book(*entry) for entry in entries] for slug, entries in lists.items()}
+    return {slug: [curated_book(*entry[:2]) for entry in entries] for slug, entries in lists.items()}
+
+
+def load_plain_ids() -> set[str]:
+    lists = json.loads(CURATED_FILE.read_text(encoding="utf-8"))
+    return {
+        curated_book(*entry[:2])["id"]
+        for entries in lists.values() for entry in entries if "plain" in entry[2:]
+    }
 
 
 CURATED = load_curated()
+PLAIN_COVERS = load_plain_ids()
+
+
+def keep_plain_covers_back(books: list[dict]) -> list[dict]:
+    """Книги с заглушкой — не раньше седьмого места; порядок остальных тот же."""
+    real = [book for book in books if book["id"] not in PLAIN_COVERS]
+    plain = [book for book in books if book["id"] in PLAIN_COVERS]
+    front, rest = real[:FRONT_BOOKS], real[FRONT_BOOKS:]
+    positions = {book["id"]: index for index, book in enumerate(books)}
+    return front + sorted(rest + plain, key=lambda book: positions[book["id"]])
 
 
 JUNK_MARKERS = (
@@ -788,7 +814,7 @@ def place_across_shelves(built: dict, day: str | None = None) -> dict:
             if len(kept) == BOOKS_PER_SHELF:
                 break
         log(f"{slug}: {len(kept)} books after placing")
-        built[slug]["books"] = kept
+        built[slug]["books"] = keep_plain_covers_back(kept) if slug in CURATED else kept
     return built
 
 

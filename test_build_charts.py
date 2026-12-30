@@ -46,6 +46,18 @@ class CuratedShelves(unittest.TestCase):
         self.assertEqual(len(fantasy), 24)
         self.assertTrue(all(title.startswith("Сказка") for title in fantasy), fantasy)
 
+    def test_plain_covers_are_few_and_never_up_front(self):
+        for slug in SLUGS:
+            plain = [b for b in charts.CURATED[slug] if b["id"] in charts.PLAIN_COVERS]
+            self.assertLessEqual(len(plain), 3, slug)
+        start = datetime.date(2027, 1, 1)
+        for n in range(366):
+            placed = charts.place_across_shelves(shelves(), str(start + datetime.timedelta(days=n)))
+            for slug in SLUGS:
+                front = [b["id"] for b in placed[slug]["books"][:charts.FRONT_BOOKS]]
+                self.assertFalse(charts.PLAIN_COVERS & set(front), (slug, n))
+                self.assertEqual(len(placed[slug]["books"]), 24)
+
     def test_first_books_change_from_day_to_day(self):
         start = datetime.date(2027, 1, 1)
         days = [str(start + datetime.timedelta(days=n)) for n in range(7)]
