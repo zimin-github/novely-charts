@@ -261,6 +261,43 @@ GENRES = {
     },
 }
 
+# --- Отобранные подборки -----------------------------------------------------
+#
+# Жанры, где чарт Open Library читать нечего: в «Нон-фикшн» приходило четыре
+# случайные книги, в «Бизнес» — шесть, в «Психологию» — романы. Их полки —
+# списки из `curated_shelves.json`, по 36 книг; приложение берёт из ленты
+# первые 24, и `rotate_daily` каждый день ставит вперёд другие.
+#
+# Сеть им не нужна. Обложки в ленте нет нарочно: обложки Apple хранить у себя
+# нельзя, а у Open Library этих изданий почти нет. Пустую `coverURL`
+# приложение (с версии 1.0) само находит по названию и автору у Apple,
+# Open Library и Фантлаба — поэтому в список берутся только книги, для которых
+# такой поиск что-то находит.
+CURATED_FILE = pathlib.Path(__file__).parent / "curated_shelves.json"
+
+
+def curated_book(title: str, author: str) -> dict:
+    digest = hashlib.sha1(f"{title}|{author}".encode("utf-8")).hexdigest()[:16]
+    return {
+        "id": f"novely-curated/{digest}",
+        "title": title,
+        "authors": [author],
+        "publishedDate": "",
+        "description": "",
+        "isbn": "",
+        "coverURL": "",
+        "totalPages": 0,
+    }
+
+
+def load_curated() -> dict[str, list[dict]]:
+    lists = json.loads(CURATED_FILE.read_text(encoding="utf-8"))
+    return {slug: [curated_book(*entry) for entry in entries] for slug, entries in lists.items()}
+
+
+CURATED = load_curated()
+
+
 JUNK_MARKERS = (
     "фанфик", "рабочая тетрадь", "раскраска", "краткое содержание",
     "краткое изложение", "путеводитель по", "читательский дневник",
@@ -615,6 +652,9 @@ def previous_shelves() -> dict:
 
 
 def build_shelf(slug: str, config: dict, previous: dict | None = None) -> dict:
+    if slug in CURATED:
+        log(f"{slug}: {len(CURATED[slug])} books from the hand-picked list")
+        return {"title": config["title"], "source": "curated", "books": list(CURATED[slug])}
     log(f"{slug}: live chart…")
     books = live_chart(slug, config)
     source = "openlibrary"
@@ -664,6 +704,13 @@ def book_key(book: dict) -> str:
     return f"{book['title'].lower()}|{surname}"
 
 
+def title_key(book: dict) -> str:
+    """Название без подзаголовка: по нему узнают книгу из отобранного списка
+    на чужой полке, где автор может быть подписан латиницей."""
+    head = re.split(r"[.:?!…]", book["title"].lower().replace("ё", "е"))[0]
+    return "".join(character for character in head if character.isalnum())
+
+
 # Сколько книг в начале полки стоят на месте — верх чарта, самые читаемые.
 ANCHORED_BOOKS = 0
 # Из скольких лучших кандидатов полка добирает остальное. Глубже — уже
@@ -706,7 +753,11 @@ def place_across_shelves(built: dict, day: str | None = None) -> dict:
     право быть и популярной, и фэнтези. Всё остальное получает книгу в
     единоличное владение.
 
-    Полки разбираются от самой бедной к самой богатой. У «Бизнеса» кандидатов
+    Отобранные подборки (`CURATED`) разбираются сразу после «Популярного»:
+    их книги не показывает ни одна другая жанровая полка, даже те, что
+    сегодня не вошли в первые двадцать четыре.
+
+    Остальные полки разбираются от самой бедной к самой богатой. У «Бизнеса» кандидатов
     десяток, у «Фэнтези» — полторы сотни; если богатые выбирают первыми, они
     забирают общие книги, и бедная полка остаётся пустой. Наоборот — каждому
     хватает.
@@ -720,12 +771,17 @@ def place_across_shelves(built: dict, day: str | None = None) -> dict:
     if popular:
         popular["books"] = popular["books"][:BOOKS_PER_SHELF]
 
-    genres = [slug for slug in built if slug != "popular"]
-    for slug in sorted(genres, key=lambda slug: len(built[slug]["books"])):
+    popular_titles = {title_key(book) for book in popular["books"]} if popular else set()
+    curated = [slug for slug in built if slug in CURATED]
+    curated_titles = {title_key(book) for slug in curated for book in built[slug]["books"]}
+
+    genres = [slug for slug in built if slug != "popular" and slug not in CURATED]
+    for slug in curated + sorted(genres, key=lambda slug: len(built[slug]["books"])):
+        taken = popular_titles if slug in CURATED else curated_titles
         kept = []
         for book in built[slug]["books"]:
             key = book_key(book)
-            if key in used:
+            if key in used or title_key(book) in taken:
                 continue
             kept.append(book)
             used.add(key)
@@ -740,8 +796,10 @@ def main() -> int:
     previous = previous_shelves()
     built = {slug: build_shelf(slug, config, previous.get(slug)) for slug, config in GENRES.items()}
     # И вчерашние книги, взятые вместо молчащего источника, — через тот же фильтр.
-    for shelf in built.values():
-        shelf["books"] = [book for book in shelf["books"] if is_publishable(book)]
+    # Отобранные списки он бы выбросил целиком: у них нет обложки в ленте.
+    for slug, shelf in built.items():
+        if slug not in CURATED:
+            shelf["books"] = [book for book in shelf["books"] if is_publishable(book)]
     built = place_across_shelves(built)
     # A shelf with nothing in it is left out of the feed rather than published
     # empty, and `newReleases` and `nonFiction` are left out every time: Open
@@ -774,8 +832,9 @@ def main() -> int:
             "dataLicence": "CC0 — https://openlibrary.org/developers/api",
             "coverImages": "Referenced by URL from covers.openlibrary.org; not copied.",
             "curatedShelves": (
-                "Shelves marked \"curated\" are Novely's own editorial lists; "
-                "their editions are resolved through Open Library."
+                "Shelves marked \"curated\" are Novely's own editorial lists. "
+                "A book there carries a title and an author only; an empty "
+                "coverURL means the app finds the cover itself."
             ),
             "googleBooks": (
                 "Not present. Google Books is called live by the app, per reader "
