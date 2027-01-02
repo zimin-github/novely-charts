@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T12:20:21Z",
+ "generatedAt": "2027-01-02T11:13:40Z",
  "attribution": {
   "dataSource": "Open Library (Internet Archive)",
   "dataSourceURL": "https://openlibrary.org/",
@@ -16,162 +16,28 @@
    "source": "openlibrary",
    "books": [
     {
-     "id": "/books/OL34898577M",
-     "title": "Приключения Гекльберри Финна",
+     "id": "/books/OL32102654M",
+     "title": "Гордость & предубеждение",
      "authors": [
-      "М.Твен"
+      "Джейн Остин"
      ],
-     "publishedDate": "1876",
+     "publishedDate": "1813",
      "description": "",
-     "isbn": "9781519764362",
-     "coverURL": "https://covers.openlibrary.org/b/id/15182329-L.jpg",
-     "totalPages": 346
-    },
-    {
-     "id": "/books/OL12539210M",
-     "title": "Мешок с костями",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1998",
-     "description": "",
-     "isbn": "9785170177301",
-     "coverURL": "https://covers.openlibrary.org/b/id/13035742-L.jpg",
-     "totalPages": 608
-    },
-    {
-     "id": "/books/OL35094887M",
-     "title": "Над кукушкиным гнездом",
-     "authors": [
-      "Кен Кизи"
-     ],
-     "publishedDate": "1962",
-     "description": "",
-     "isbn": "9785699691975",
-     "coverURL": "https://covers.openlibrary.org/b/id/12064280-L.jpg",
-     "totalPages": 311
-    },
-    {
-     "id": "/books/OL12540983M",
-     "title": "Долгая прогулка",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1979",
-     "description": "",
-     "isbn": "9785170255481",
-     "coverURL": "https://covers.openlibrary.org/b/id/14653609-L.jpg",
+     "isbn": "9785818905679",
+     "coverURL": "https://covers.openlibrary.org/b/id/10759488-L.jpg",
      "totalPages": 352
     },
     {
-     "id": "/books/OL27142898M",
-     "title": "На пятьдесят оттенков темнее",
+     "id": "/books/OL44570103M",
+     "title": "Бессонница",
      "authors": [
-      "E. L. James"
+      "Стивен Кинг"
      ],
-     "publishedDate": "2011",
+     "publishedDate": "1994",
      "description": "",
-     "isbn": "9785699590162",
-     "coverURL": "https://covers.openlibrary.org/b/id/14566714-L.jpg",
-     "totalPages": 590
-    },
-    {
-     "id": "/books/OL23034780M",
-     "title": "Код да Винчи",
-     "authors": [
-      "Дэн Браун"
-     ],
-     "publishedDate": "2003",
-     "description": "",
-     "isbn": "9785170224579",
-     "coverURL": "https://covers.openlibrary.org/b/id/8396573-L.jpg",
-     "totalPages": 492
-    },
-    {
-     "id": "/books/OL15445384M",
-     "title": "Заводной Апельсин",
-     "authors": [
-      "Энтони Бёрджесс"
-     ],
-     "publishedDate": "1962",
-     "description": "",
-     "isbn": "9785280023703",
-     "coverURL": "https://covers.openlibrary.org/b/id/14431060-L.jpg",
-     "totalPages": 192
-    },
-    {
-     "id": "/books/OL22957228M",
-     "title": "Ребекка",
-     "authors": [
-      "Д. Дюморье"
-     ],
-     "publishedDate": "1938",
-     "description": "",
-     "isbn": "9785859650132",
-     "coverURL": "https://covers.openlibrary.org/b/id/14543878-L.jpg",
-     "totalPages": 386
-    },
-    {
-     "id": "/books/OL9039627M",
-     "title": "Возвращение короля",
-     "authors": [
-      "J.R.R. Tolkien"
-     ],
-     "publishedDate": "1950",
-     "description": "",
-     "isbn": "9785040019014",
-     "coverURL": "https://covers.openlibrary.org/b/id/9293483-L.jpg",
-     "totalPages": 502
-    },
-    {
-     "id": "/books/OL27138268M",
-     "title": "Сойка-пересмешница",
-     "authors": [
-      "Сьюзен Коллинз"
-     ],
-     "publishedDate": "2010",
-     "description": "",
-     "isbn": "9785271424557",
-     "coverURL": "https://covers.openlibrary.org/b/id/15168538-L.jpg",
-     "totalPages": 423
-    },
-    {
-     "id": "/books/OL2270254M",
-     "title": "Двадцать тысячь лье под водой",
-     "authors": [
-      "Жюль Верн"
-     ],
-     "publishedDate": "1870",
-     "description": "",
-     "isbn": "9788495311177",
-     "coverURL": "https://covers.openlibrary.org/b/id/6573517-L.jpg",
-     "totalPages": 324
-    },
-    {
-     "id": "/books/OL29554503M",
-     "title": "Гарри Поттер и Тайная комната",
-     "authors": [
-      "Джоан Роулинг"
-     ],
-     "publishedDate": "1998",
-     "description": "",
-     "isbn": "9785389077812",
-     "coverURL": "https://covers.openlibrary.org/b/id/15159924-L.jpg",
-     "totalPages": 339
-    },
-    {
-     "id": "/books/OL35143635M",
-     "title": "Книжный вор",
-     "authors": [
-      "Markus Zusak",
-      "Alexandra Ernst",
-      "Pirkko Biström"
-     ],
-     "publishedDate": "1998",
-     "description": "",
-     "isbn": "9785699528110",
-     "coverURL": "https://covers.openlibrary.org/b/id/12065918-L.jpg",
-     "totalPages": 558
+     "isbn": "9785170178285",
+     "coverURL": "https://covers.openlibrary.org/b/id/13109300-L.jpg",
+     "totalPages": 719
     },
     {
      "id": "/books/OL61135107M",
@@ -186,76 +52,136 @@
      "totalPages": 246
     },
     {
-     "id": "/books/OL12537634M",
-     "title": "Как писать книги",
+     "id": "/books/OL45170658M",
+     "title": "Большие надежды",
+     "authors": [
+      "Ч. Диккенс"
+     ],
+     "publishedDate": "1861",
+     "description": "",
+     "isbn": "9785170695010",
+     "coverURL": "https://covers.openlibrary.org/b/id/13353431-L.jpg",
+     "totalPages": 482
+    },
+    {
+     "id": "/books/OL27142898M",
+     "title": "На пятьдесят оттенков темнее",
+     "authors": [
+      "E. L. James"
+     ],
+     "publishedDate": "2011",
+     "description": "",
+     "isbn": "9785699590162",
+     "coverURL": "https://covers.openlibrary.org/b/id/14566714-L.jpg",
+     "totalPages": 590
+    },
+    {
+     "id": "/books/OL27064170M",
+     "title": "И вспыхнет пламя",
+     "authors": [
+      "Сьюзен Коллинз"
+     ],
+     "publishedDate": "2009",
+     "description": "",
+     "isbn": "9785170671281",
+     "coverURL": "https://covers.openlibrary.org/b/id/15168032-L.jpg",
+     "totalPages": 400
+    },
+    {
+     "id": "/books/OL26457807M",
+     "title": "Игра Эндера",
+     "authors": [
+      "Orson Scott Card"
+     ],
+     "publishedDate": "1985",
+     "description": "",
+     "isbn": "9785389065819",
+     "coverURL": "https://covers.openlibrary.org/b/id/8186417-L.jpg",
+     "totalPages": 352
+    },
+    {
+     "id": "/books/OL61621462M",
+     "title": "Именинница",
+     "authors": [
+      "Дуглас, П. 1977- Пенелопа"
+     ],
+     "publishedDate": "2018",
+     "description": "",
+     "isbn": "9785171172930",
+     "coverURL": "https://covers.openlibrary.org/b/id/15213456-L.jpg",
+     "totalPages": 479
+    },
+    {
+     "id": "/books/OL23034780M",
+     "title": "Код да Винчи",
+     "authors": [
+      "Дэн Браун"
+     ],
+     "publishedDate": "2003",
+     "description": "",
+     "isbn": "9785170224579",
+     "coverURL": "https://covers.openlibrary.org/b/id/8396573-L.jpg",
+     "totalPages": 492
+    },
+    {
+     "id": "/books/OL32046827M",
+     "title": "Мёртвая зона",
      "authors": [
       "Стивен Кинг"
      ],
-     "publishedDate": "1999",
+     "publishedDate": "1979",
      "description": "",
-     "isbn": "9785170077779",
-     "coverURL": "https://covers.openlibrary.org/b/id/9255888-L.jpg",
-     "totalPages": 288
+     "isbn": "9785770708417",
+     "coverURL": "https://covers.openlibrary.org/b/id/14652746-L.jpg",
+     "totalPages": 426
     },
     {
-     "id": "/books/OL12540541M",
-     "title": "Волки Кальи",
+     "id": "/books/OL43717571M",
+     "title": "Молчание ягнят",
      "authors": [
-      "Стивен Кинг"
+      "Thomas Harris"
      ],
-     "publishedDate": "1997",
+     "publishedDate": "1988",
      "description": "",
-     "isbn": "9785170236459",
-     "coverURL": "https://covers.openlibrary.org/b/id/14656136-L.jpg",
-     "totalPages": 714
+     "isbn": "9785699585007",
+     "coverURL": "https://covers.openlibrary.org/b/id/15228726-L.jpg",
+     "totalPages": 352
     },
     {
-     "id": "/books/OL38565762M",
-     "title": "Стрелок",
+     "id": "/books/OL24609733M",
+     "title": "Имя ветра",
      "authors": [
-      "Стивен Кинг"
+      "Patrick Rothfuss"
      ],
-     "publishedDate": "1976",
+     "publishedDate": "2007",
      "description": "",
-     "isbn": "9785170770519",
-     "coverURL": "https://covers.openlibrary.org/b/id/12802998-L.jpg",
-     "totalPages": 255
+     "isbn": "9785699399376",
+     "coverURL": "https://covers.openlibrary.org/b/id/6692522-L.jpg",
+     "totalPages": 744
     },
     {
-     "id": "/books/OL36631910M",
-     "title": "Маленький принц",
+     "id": "/books/OL21898446M",
+     "title": "Две твердыни",
      "authors": [
-      "Antoine de Saint-Exupéry"
+      "J.R.R. Tolkien"
      ],
-     "publishedDate": "1943",
+     "publishedDate": "1954",
      "description": "",
-     "isbn": "9785882156922",
-     "coverURL": "https://covers.openlibrary.org/b/id/12525191-L.jpg",
-     "totalPages": 96
+     "isbn": "9785050023971",
+     "coverURL": "https://covers.openlibrary.org/b/id/14338259-L.jpg",
+     "totalPages": 435
     },
     {
-     "id": "/books/OL59121051M",
-     "title": "Мечтают ли андроиды об электроовцах?",
+     "id": "/books/OL44897339M",
+     "title": "Все закончится на нас",
      "authors": [
-      "Филип К. Дик"
+      "Колин Гувер"
      ],
-     "publishedDate": "1968",
+     "publishedDate": "2012",
      "description": "",
-     "isbn": "9785041141585",
-     "coverURL": "https://covers.openlibrary.org/b/id/15087606-L.jpg",
-     "totalPages": 224
-    },
-    {
-     "id": "/books/OL12538267M",
-     "title": "Убийство в Восточном экспрессе",
-     "authors": [
-      "Агата Кристи"
-     ],
-     "publishedDate": "1933",
-     "description": "",
-     "isbn": "9785170120215",
-     "coverURL": "https://covers.openlibrary.org/b/id/14571785-L.jpg",
-     "totalPages": 240
+     "isbn": "9785041633554",
+     "coverURL": "https://covers.openlibrary.org/b/id/13114830-L.jpg",
+     "totalPages": 384
     },
     {
      "id": "/books/OL23066517M",
@@ -270,123 +196,40 @@
      "totalPages": 134
     },
     {
-     "id": "/books/OL26931142M",
-     "title": "Сто лет одиночества",
+     "id": "/works/OL166952W",
+     "title": "Белые ночи",
      "authors": [
-      "Габриэль Гарсиа Маркес"
+      "Фёдор Достоевский"
      ],
-     "publishedDate": "1967",
+     "publishedDate": "1848",
      "description": "",
-     "isbn": "9785171041557",
-     "coverURL": "https://covers.openlibrary.org/b/id/10830339-L.jpg",
-     "totalPages": 432
+     "isbn": "9788482650128",
+     "coverURL": "https://covers.openlibrary.org/b/id/3293338-L.jpg",
+     "totalPages": 126
     },
     {
-     "id": "/books/OL49799734M",
-     "title": "Цвет волшебства",
+     "id": "/books/OL48577768M",
+     "title": "Госпожа Бовари",
      "authors": [
-      "Terry Pratchett"
+      "Гюстав Флобер"
      ],
-     "publishedDate": "1983",
+     "publishedDate": "1856",
      "description": "",
-     "isbn": "9785040079957",
-     "coverURL": "https://covers.openlibrary.org/b/id/14647238-L.jpg",
-     "totalPages": 239
+     "isbn": "9782035834133",
+     "coverURL": "https://covers.openlibrary.org/b/id/14362476-L.jpg",
+     "totalPages": 351
     },
     {
-     "id": "/books/OL43717571M",
-     "title": "Молчание ягнят",
+     "id": "/books/OL9039627M",
+     "title": "Возвращение короля",
      "authors": [
-      "Thomas Harris"
+      "J.R.R. Tolkien"
      ],
-     "publishedDate": "1988",
+     "publishedDate": "1950",
      "description": "",
-     "isbn": "9785699585007",
-     "coverURL": "https://covers.openlibrary.org/b/id/15228726-L.jpg",
-     "totalPages": 352
-    }
-   ]
-  },
-  "fantasy": {
-   "title": "Фэнтези",
-   "source": "openlibrary",
-   "books": [
-    {
-     "id": "/books/OL22926722M",
-     "title": "Основание",
-     "authors": [
-      "Isaac Asimov"
-     ],
-     "publishedDate": "1951",
-     "description": "",
-     "isbn": "9780586071113",
-     "coverURL": "https://covers.openlibrary.org/b/id/15177609-L.jpg",
-     "totalPages": 240
-    },
-    {
-     "id": "/books/OL32818857M",
-     "title": "По закону любви",
-     "authors": [
-      "Lynsay Sands",
-      "Hannah Howell",
-      "Jackie Kessler",
-      "Richelle Mead",
-      "Richelle Mead",
-      "Saranna DeWylde"
-     ],
-     "publishedDate": "2008",
-     "description": "",
-     "isbn": "9785170722716",
-     "coverURL": "https://covers.openlibrary.org/b/id/15217501-L.jpg",
-     "totalPages": 396
-    },
-    {
-     "id": "/books/OL27323741M",
-     "title": "Звёздные Войны. Путь повстанца",
-     "authors": [
-      "Beth Revis"
-     ],
-     "publishedDate": "2017",
-     "description": "",
-     "isbn": "9785389139824",
-     "coverURL": "https://covers.openlibrary.org/b/id/8790664-L.jpg",
-     "totalPages": 416
-    },
-    {
-     "id": "/books/OL26291708M",
-     "title": "Из праха восставшие",
-     "authors": [
-      "Рэй Брэдбери"
-     ],
-     "publishedDate": "2001",
-     "description": "",
-     "isbn": "9785699082094",
-     "coverURL": "https://covers.openlibrary.org/b/id/9223646-L.jpg",
-     "totalPages": 206
-    },
-    {
-     "id": "/books/OL23092572M",
-     "title": "Крылья",
-     "authors": [
-      "Terry Pratchett"
-     ],
-     "publishedDate": "1990",
-     "description": "",
-     "isbn": "9785699116782",
-     "coverURL": "https://covers.openlibrary.org/b/id/12592971-L.jpg",
-     "totalPages": 215
-    },
-    {
-     "id": "/books/OL26421370M",
-     "title": "Рассвет",
-     "authors": [
-      "Стефани Майер"
-     ],
-     "publishedDate": "2008",
-     "description": "",
-     "isbn": "9785170584697",
-     "coverURL": "https://covers.openlibrary.org/b/id/12643356-L.jpg",
-     "totalPages": 756
+     "isbn": "9785040019014",
+     "coverURL": "https://covers.openlibrary.org/b/id/9293483-L.jpg",
+     "totalPages": 502
     },
     {
      "id": "/books/OL22106946M",
@@ -401,29 +244,142 @@
      "totalPages": 672
     },
     {
-     "id": "/books/OL41429639M",
-     "title": "Чернильное сердце",
+     "id": "/books/OL9058508M",
+     "title": "Гарри Поттер и философский камень",
      "authors": [
-      "Cornelia Funke"
+      "Джоан Роулинг"
      ],
-     "publishedDate": "2003",
+     "publishedDate": "1997",
      "description": "",
-     "isbn": "9785389032118",
-     "coverURL": "https://covers.openlibrary.org/b/id/14367259-L.jpg",
-     "totalPages": 548
+     "isbn": "9785845105127",
+     "coverURL": "https://covers.openlibrary.org/b/id/8267739-L.jpg",
+     "totalPages": 302
     },
     {
-     "id": "/books/OL50566973M",
-     "title": "Колыбель для кошки",
+     "id": "/books/OL9044529M",
+     "title": "Гарри Поттер и узник Азкабана",
      "authors": [
-      "Kurt Vonnegut",
-      "Martí Sales Sariola"
+      "Джоан Роулинг"
      ],
-     "publishedDate": "1963",
+     "publishedDate": "1999",
      "description": "",
-     "isbn": "9785170608171",
-     "coverURL": "https://covers.openlibrary.org/b/id/14572648-L.jpg",
-     "totalPages": 231
+     "isbn": "9785353003700",
+     "coverURL": "https://covers.openlibrary.org/b/id/12728909-L.jpg",
+     "totalPages": 416
+    },
+    {
+     "id": "/books/OL32931032M",
+     "title": "Говори",
+     "authors": [
+      "Laurie Halse Anderson"
+     ],
+     "publishedDate": "1999",
+     "description": "",
+     "isbn": "9785389085176",
+     "coverURL": "https://covers.openlibrary.org/b/id/11551802-L.jpg",
+     "totalPages": 219
+    },
+    {
+     "id": "/books/OL26931142M",
+     "title": "Сто лет одиночества",
+     "authors": [
+      "Габриэль Гарсиа Маркес"
+     ],
+     "publishedDate": "1967",
+     "description": "",
+     "isbn": "9785171041557",
+     "coverURL": "https://covers.openlibrary.org/b/id/10830339-L.jpg",
+     "totalPages": 432
+    },
+    {
+     "id": "/books/OL36691602M",
+     "title": "Мальчик в полосатой пижаме",
+     "authors": [
+      "John Boyne"
+     ],
+     "publishedDate": "2006",
+     "description": "",
+     "isbn": "9785864716632",
+     "coverURL": "https://covers.openlibrary.org/b/id/12575852-L.jpg",
+     "totalPages": 216
+    }
+   ]
+  },
+  "fantasy": {
+   "title": "Фэнтези",
+   "source": "openlibrary",
+   "books": [
+    {
+     "id": "/books/OL35676080M",
+     "title": "Сказки Барда Бидля",
+     "authors": [
+      "Джоан Роулинг"
+     ],
+     "publishedDate": "2008",
+     "description": "",
+     "isbn": "9785353040170",
+     "coverURL": "https://covers.openlibrary.org/b/id/12376752-L.jpg",
+     "totalPages": 128
+    },
+    {
+     "id": "/books/OL53203058M",
+     "title": "Колдун и кристалл",
+     "authors": [
+      "Стивен Кинг"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785237008128",
+     "coverURL": "https://covers.openlibrary.org/b/id/14656068-L.jpg",
+     "totalPages": 718
+    },
+    {
+     "id": "/books/OL27184115M",
+     "title": "Дом Аида",
+     "authors": [
+      "Рик Риордан"
+     ],
+     "publishedDate": "2013",
+     "description": "",
+     "isbn": "9785699675333",
+     "coverURL": "https://covers.openlibrary.org/b/id/15087704-L.jpg",
+     "totalPages": 597
+    },
+    {
+     "id": "/books/OL36631910M",
+     "title": "Маленький принц",
+     "authors": [
+      "Antoine de Saint-Exupéry"
+     ],
+     "publishedDate": "1943",
+     "description": "",
+     "isbn": "9785882156922",
+     "coverURL": "https://covers.openlibrary.org/b/id/12525191-L.jpg",
+     "totalPages": 96
+    },
+    {
+     "id": "/books/OL23027844M",
+     "title": "Катастрофанархисториязвандалкогорючий волшебный пунш",
+     "authors": [
+      "Michael Ende"
+     ],
+     "publishedDate": "1989",
+     "description": "",
+     "isbn": "9785942783969",
+     "coverURL": "https://covers.openlibrary.org/b/id/14435504-L.jpg",
+     "totalPages": 232
+    },
+    {
+     "id": "/books/OL23092572M",
+     "title": "Крылья",
+     "authors": [
+      "Terry Pratchett"
+     ],
+     "publishedDate": "1990",
+     "description": "",
+     "isbn": "9785699116782",
+     "coverURL": "https://covers.openlibrary.org/b/id/12592971-L.jpg",
+     "totalPages": 215
     },
     {
      "id": "/books/OL52090299M",
@@ -452,138 +408,101 @@
      "totalPages": 343
     },
     {
-     "id": "/books/OL26278860M",
-     "title": "Станислав",
+     "id": "/books/OL35408199M",
+     "title": "Проклятие Шалиона",
      "authors": [
-      "Станислав Лем"
+      "Lois McMaster Bujold"
      ],
-     "publishedDate": "1979",
+     "publishedDate": "1991",
      "description": "",
-     "isbn": "9785170403004",
-     "coverURL": "https://covers.openlibrary.org/b/id/7948548-L.jpg",
-     "totalPages": 378
+     "isbn": "9785170160105",
+     "coverURL": "https://covers.openlibrary.org/b/id/12250343-L.jpg",
+     "totalPages": 442
     },
     {
-     "id": "/books/OL39484797M",
-     "title": "Икабог",
+     "id": "/books/OL51153313M",
+     "title": "Плененный принц",
      "authors": [
-      "Джоан Роулинг"
+      "C. S. Pacat"
      ],
-     "publishedDate": "2019",
+     "publishedDate": "2013",
      "description": "",
-     "isbn": "9785389184930",
-     "coverURL": "https://covers.openlibrary.org/b/id/15774798-L.jpg",
-     "totalPages": 304
+     "isbn": "9785604629062",
+     "coverURL": "https://covers.openlibrary.org/b/id/14587333-L.jpg",
+     "totalPages": 256
     },
     {
-     "id": "/books/OL40295417M",
-     "title": "Мост в Терабитию",
+     "id": "/books/OL12584498M",
+     "title": "Землекопы",
      "authors": [
-      "Katherine Paterson"
+      "Terry Pratchett"
      ],
-     "publishedDate": "1972",
+     "publishedDate": "1990",
      "description": "",
-     "isbn": "9785389094857",
-     "coverURL": "https://covers.openlibrary.org/b/id/12999701-L.jpg",
-     "totalPages": 152
+     "isbn": "9785699108091",
+     "coverURL": "https://covers.openlibrary.org/b/id/12590098-L.jpg",
+     "totalPages": 224
     },
     {
-     "id": "/books/OL37015069M",
-     "title": "Джонни и бомба",
+     "id": "/books/OL22926722M",
+     "title": "Основание",
+     "authors": [
+      "Isaac Asimov"
+     ],
+     "publishedDate": "1951",
+     "description": "",
+     "isbn": "9780586071113",
+     "coverURL": "https://covers.openlibrary.org/b/id/15177609-L.jpg",
+     "totalPages": 240
+    },
+    {
+     "id": "/books/OL26305820M",
+     "title": "Санта-Хрякус",
      "authors": [
       "Terry Pratchett"
      ],
      "publishedDate": "1996",
      "description": "",
-     "isbn": "9785699101214",
-     "coverURL": "https://covers.openlibrary.org/b/id/12594476-L.jpg",
-     "totalPages": 250
+     "isbn": "9785699091959",
+     "coverURL": "https://covers.openlibrary.org/b/id/14646150-L.jpg",
+     "totalPages": 383
     },
     {
-     "id": "/books/OL12584915M",
-     "title": "Стража! Стража!",
+     "id": "/books/OL26291708M",
+     "title": "Из праха восставшие",
      "authors": [
-      "Terry Pratchett"
-     ],
-     "publishedDate": "1989",
-     "description": "",
-     "isbn": "9785699174317",
-     "coverURL": "https://covers.openlibrary.org/b/id/13095550-L.jpg",
-     "totalPages": 384
-    },
-    {
-     "id": "/books/OL9045568M",
-     "title": "Дело Джен, или Эйра немилосердия",
-     "authors": [
-      "Jasper Fforde",
-      "Roxane Azimi",
-      "Jasper Fforde"
+      "Рэй Брэдбери"
      ],
      "publishedDate": "2001",
      "description": "",
-     "isbn": "9785699101139",
-     "coverURL": "https://covers.openlibrary.org/b/id/2401550-L.jpg",
-     "totalPages": 380
+     "isbn": "9785699082094",
+     "coverURL": "https://covers.openlibrary.org/b/id/9223646-L.jpg",
+     "totalPages": 206
     },
     {
-     "id": "/books/OL38217962M",
-     "title": "Пир стервятников",
+     "id": "/books/OL40463375M",
+     "title": "Момо",
      "authors": [
-      "Джордж Мартин"
+      "Michael Ende"
      ],
-     "publishedDate": "2005",
+     "publishedDate": "1973",
      "description": "",
-     "isbn": "9785170795895",
-     "coverURL": "https://covers.openlibrary.org/b/id/12767185-L.jpg",
-     "totalPages": 800
+     "isbn": "9785942788568",
+     "coverURL": "https://covers.openlibrary.org/b/id/14547708-L.jpg",
+     "totalPages": 269
     },
     {
-     "id": "/books/OL26647548M",
-     "title": "Новолуние",
+     "id": "/books/OL12537451M",
+     "title": "Сильмариллион",
      "authors": [
-      "Стефани Майер"
+      "J.R.R. Tolkien",
+      "Christopher Tolkien"
      ],
-     "publishedDate": "2006",
+     "publishedDate": "1977",
      "description": "",
-     "isbn": "9785170485659",
-     "coverURL": "https://covers.openlibrary.org/b/id/12643311-L.jpg",
-     "totalPages": 563
-    },
-    {
-     "id": "/books/OL38219539M",
-     "title": "Битва королей",
-     "authors": [
-      "Джордж Мартин"
-     ],
-     "publishedDate": "1998",
-     "description": "",
-     "isbn": "9785170762071",
-     "coverURL": "https://covers.openlibrary.org/b/id/12767858-L.jpg",
-     "totalPages": 761
-    },
-    {
-     "id": "/books/OL38221278M",
-     "title": "Буря мечей",
-     "authors": [
-      "Джордж Мартин"
-     ],
-     "publishedDate": "2000",
-     "description": "",
-     "isbn": "9785170762088",
-     "coverURL": "https://covers.openlibrary.org/b/id/12769251-L.jpg",
-     "totalPages": 992
-    },
-    {
-     "id": "/books/OL38231252M",
-     "title": "Рассказ Служанки",
-     "authors": [
-      "Margaret Atwood"
-     ],
-     "publishedDate": "1985",
-     "description": "",
-     "isbn": "9785699909568",
-     "coverURL": "https://covers.openlibrary.org/b/id/12776275-L.jpg",
-     "totalPages": 352
+     "isbn": "9785170066339",
+     "coverURL": "https://covers.openlibrary.org/b/id/14517836-L.jpg",
+     "totalPages": 423
     },
     {
      "id": "/books/OL8818007M",
@@ -598,16 +517,89 @@
      "totalPages": 464
     },
     {
-     "id": "/books/OL12584498M",
-     "title": "Землекопы",
+     "id": "/books/OL41429639M",
+     "title": "Чернильное сердце",
+     "authors": [
+      "Cornelia Funke"
+     ],
+     "publishedDate": "2003",
+     "description": "",
+     "isbn": "9785389032118",
+     "coverURL": "https://covers.openlibrary.org/b/id/14367259-L.jpg",
+     "totalPages": 548
+    },
+    {
+     "id": "/books/OL58467861M",
+     "title": "Снесла Баба Яга яичко",
+     "authors": [
+      "Dubravka Ugrešić"
+     ],
+     "publishedDate": "2005",
+     "description": "",
+     "isbn": "9789726959397",
+     "coverURL": "https://covers.openlibrary.org/b/id/14860186-L.jpg",
+     "totalPages": 346
+    },
+    {
+     "id": "/books/OL50566973M",
+     "title": "Колыбель для кошки",
+     "authors": [
+      "Kurt Vonnegut",
+      "Martí Sales Sariola"
+     ],
+     "publishedDate": "1963",
+     "description": "",
+     "isbn": "9785170608171",
+     "coverURL": "https://covers.openlibrary.org/b/id/14572648-L.jpg",
+     "totalPages": 231
+    },
+    {
+     "id": "/books/OL45119801M",
+     "title": "Шестерка воронов",
+     "authors": [
+      "Leigh Bardugo"
+     ],
+     "publishedDate": "2015",
+     "description": "",
+     "isbn": "9785171366162",
+     "coverURL": "https://covers.openlibrary.org/b/id/13122069-L.jpg",
+     "totalPages": 512
+    },
+    {
+     "id": "/books/OL60129645M",
+     "title": "Клык и коготь",
+     "authors": [
+      "Jo Walton"
+     ],
+     "publishedDate": "2003",
+     "description": "",
+     "isbn": "9788072547715",
+     "coverURL": "https://covers.openlibrary.org/b/id/15123567-L.jpg",
+     "totalPages": 412
+    },
+    {
+     "id": "/books/OL9045576M",
+     "title": "Последнее континент",
      "authors": [
       "Terry Pratchett"
      ],
-     "publishedDate": "1990",
+     "publishedDate": "1998",
      "description": "",
-     "isbn": "9785699108091",
-     "coverURL": "https://covers.openlibrary.org/b/id/12590098-L.jpg",
-     "totalPages": 224
+     "isbn": "9785699128419",
+     "coverURL": "https://covers.openlibrary.org/b/id/13046480-L.jpg",
+     "totalPages": 406
+    },
+    {
+     "id": "/books/OL32752834M",
+     "title": "Танцующая с бурей",
+     "authors": [
+      "Jay Kristoff"
+     ],
+     "publishedDate": "2012",
+     "description": "",
+     "isbn": "9785171176778",
+     "coverURL": "https://covers.openlibrary.org/b/id/15174012-L.jpg",
+     "totalPages": 496
     }
    ]
   },
@@ -615,139 +607,6 @@
    "title": "Детективы",
    "source": "openlibrary",
    "books": [
-    {
-     "id": "/books/OL29554502M",
-     "title": "Гарри Поттер и Принц-полукровка",
-     "authors": [
-      "J. K. Rowling",
-      "Ediciones Ediciones Rowling"
-     ],
-     "publishedDate": "2005",
-     "description": "",
-     "isbn": "9785389077911",
-     "coverURL": "https://covers.openlibrary.org/b/id/15160742-L.jpg",
-     "totalPages": 623
-    },
-    {
-     "id": "/books/OL27131765M",
-     "title": "Темная Лощина",
-     "authors": [
-      "John Connolly"
-     ],
-     "publishedDate": "2000",
-     "description": "",
-     "isbn": "9785699482641",
-     "coverURL": "https://covers.openlibrary.org/b/id/15248378-L.jpg",
-     "totalPages": 441
-    },
-    {
-     "id": "/books/OL12543670M",
-     "title": "Ночная смена",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1960",
-     "description": "",
-     "isbn": "9785237008630",
-     "coverURL": "https://covers.openlibrary.org/b/id/14651975-L.jpg",
-     "totalPages": 384
-    },
-    {
-     "id": "/books/OL61726609M",
-     "title": "Знак четырех",
-     "authors": [
-      "Артур Конан Дойл"
-     ],
-     "publishedDate": "1889",
-     "description": "",
-     "isbn": "9798785503373",
-     "coverURL": "https://covers.openlibrary.org/b/id/15216700-L.jpg",
-     "totalPages": 156
-    },
-    {
-     "id": "/books/OL32945600M",
-     "title": "Третья девушка",
-     "authors": [
-      "Агата Кристи"
-     ],
-     "publishedDate": "1966",
-     "description": "",
-     "isbn": "9785699966547",
-     "coverURL": "https://covers.openlibrary.org/b/id/11562048-L.jpg",
-     "totalPages": 253
-    },
-    {
-     "id": "/books/OL45990539M",
-     "title": "Джек Ричер, или Ловушка",
-     "authors": [
-      "Lee Child"
-     ],
-     "publishedDate": "1999",
-     "description": "",
-     "isbn": "9785699656417",
-     "coverURL": "https://covers.openlibrary.org/b/id/14425112-L.jpg",
-     "totalPages": 422
-    },
-    {
-     "id": "/books/OL35692894M",
-     "title": "Яд бесмертия",
-     "authors": [
-      "Nora Roberts"
-     ],
-     "publishedDate": "1960",
-     "description": "",
-     "isbn": "9780749934088",
-     "coverURL": "https://covers.openlibrary.org/b/id/12390860-L.jpg",
-     "totalPages": 336
-    },
-    {
-     "id": "/books/OL51479503M",
-     "title": "Убийство по-джентльменски",
-     "authors": [
-      "Джон Ле Карре"
-     ],
-     "publishedDate": "1962",
-     "description": "",
-     "isbn": "9785170962105",
-     "coverURL": "https://covers.openlibrary.org/b/id/14600121-L.jpg",
-     "totalPages": 176
-    },
-    {
-     "id": "/books/OL27230693M",
-     "title": "Джек Ричер",
-     "authors": [
-      "Lee Child"
-     ],
-     "publishedDate": "2013",
-     "description": "",
-     "isbn": "9785699923281",
-     "coverURL": "https://covers.openlibrary.org/b/id/15179851-L.jpg",
-     "totalPages": 440
-    },
-    {
-     "id": "/books/OL26384183M",
-     "title": "Ангелы и демоны",
-     "authors": [
-      "Дэн Браун"
-     ],
-     "publishedDate": "2000",
-     "description": "",
-     "isbn": "9785170280797",
-     "coverURL": "https://covers.openlibrary.org/b/id/9189643-L.jpg",
-     "totalPages": 575
-    },
-    {
-     "id": "/books/OL51158418M",
-     "title": "Пикник на Тенерифе",
-     "authors": [
-      "Лесли Чартерис"
-     ],
-     "publishedDate": "1934",
-     "description": "",
-     "isbn": "9785300005320",
-     "coverURL": "https://covers.openlibrary.org/b/id/14588477-L.jpg",
-     "totalPages": 254
-    },
     {
      "id": "/books/OL12538251M",
      "title": "Ночная тьма",
@@ -759,54 +618,6 @@
      "isbn": "9785170119516",
      "coverURL": "https://covers.openlibrary.org/b/id/12854315-L.jpg",
      "totalPages": 239
-    },
-    {
-     "id": "/books/OL27131762M",
-     "title": "Сплошные проблемы и неприятности",
-     "authors": [
-      "Lee Child"
-     ],
-     "publishedDate": "1984",
-     "description": "",
-     "isbn": "9785699495214",
-     "coverURL": "https://covers.openlibrary.org/b/id/14292250-L.jpg",
-     "totalPages": 439
-    },
-    {
-     "id": "/books/OL27153655M",
-     "title": "Джек Ричер, или выстрел",
-     "authors": [
-      "Lee Child"
-     ],
-     "publishedDate": "2005",
-     "description": "",
-     "isbn": "9785699611485",
-     "coverURL": "https://covers.openlibrary.org/b/id/15179850-L.jpg",
-     "totalPages": 436
-    },
-    {
-     "id": "/books/OL22998646M",
-     "title": "Зловещее наследство",
-     "authors": [
-      "Рут Ренделл"
-     ],
-     "publishedDate": "1967",
-     "description": "",
-     "isbn": "9785952400078",
-     "coverURL": "https://covers.openlibrary.org/b/id/14537855-L.jpg",
-     "totalPages": 249
-    },
-    {
-     "id": "/books/OL43100509M",
-     "title": "Джек Ричер, или В розыске",
-     "authors": [
-      "Lee Child"
-     ],
-     "publishedDate": "2012",
-     "description": "",
-     "isbn": "9785699827046",
-     "coverURL": "https://covers.openlibrary.org/b/id/14425233-L.jpg",
-     "totalPages": 445
     },
     {
      "id": "/books/OL43402050M",
@@ -825,64 +636,137 @@
      "totalPages": 323
     },
     {
-     "id": "/books/OL32745185M",
-     "title": "Западня для Евы",
+     "id": "/books/OL27131762M",
+     "title": "Сплошные проблемы и неприятности",
+     "authors": [
+      "Lee Child"
+     ],
+     "publishedDate": "1984",
+     "description": "",
+     "isbn": "9785699495214",
+     "coverURL": "https://covers.openlibrary.org/b/id/14292250-L.jpg",
+     "totalPages": 439
+    },
+    {
+     "id": "/books/OL26413552M",
+     "title": "Убийство на улиц Морг",
+     "authors": [
+      "Э. По"
+     ],
+     "publishedDate": "1841",
+     "description": "",
+     "isbn": "9785373031097",
+     "coverURL": "https://covers.openlibrary.org/b/id/11822919-L.jpg",
+     "totalPages": 42
+    },
+    {
+     "id": "/books/OL12540892M",
+     "title": "Черный дом",
+     "authors": [
+      "Stephen King",
+      "Peter Straub"
+     ],
+     "publishedDate": "2001",
+     "description": "",
+     "isbn": "9785170251575",
+     "coverURL": "https://covers.openlibrary.org/b/id/14652973-L.jpg",
+     "totalPages": 672
+    },
+    {
+     "id": "/books/OL51158418M",
+     "title": "Пикник на Тенерифе",
+     "authors": [
+      "Лесли Чартерис"
+     ],
+     "publishedDate": "1934",
+     "description": "",
+     "isbn": "9785300005320",
+     "coverURL": "https://covers.openlibrary.org/b/id/14588477-L.jpg",
+     "totalPages": 254
+    },
+    {
+     "id": "/books/OL27230693M",
+     "title": "Джек Ричер",
+     "authors": [
+      "Lee Child"
+     ],
+     "publishedDate": "2013",
+     "description": "",
+     "isbn": "9785699923281",
+     "coverURL": "https://covers.openlibrary.org/b/id/15179851-L.jpg",
+     "totalPages": 440
+    },
+    {
+     "id": "/books/OL12538267M",
+     "title": "Убийство в Восточном экспрессе",
+     "authors": [
+      "Агата Кристи"
+     ],
+     "publishedDate": "1933",
+     "description": "",
+     "isbn": "9785170120215",
+     "coverURL": "https://covers.openlibrary.org/b/id/14571785-L.jpg",
+     "totalPages": 240
+    },
+    {
+     "id": "/books/OL43645333M",
+     "title": "СМЕРТЕЛьНЫЙ ГРУЗ",
+     "authors": [
+      "Freeman Wills Crofts"
+     ],
+     "publishedDate": "1920",
+     "description": "",
+     "isbn": "9785170937592",
+     "coverURL": "https://covers.openlibrary.org/b/id/14857036-L.jpg",
+     "totalPages": 326
+    },
+    {
+     "id": "/books/OL39794172M",
+     "title": "Утраченный символ",
+     "authors": [
+      "Дэн Браун"
+     ],
+     "publishedDate": "2009",
+     "description": "",
+     "isbn": "9785170251957",
+     "coverURL": "https://covers.openlibrary.org/b/id/12904246-L.jpg",
+     "totalPages": 604
+    },
+    {
+     "id": "/books/OL27153655M",
+     "title": "Джек Ричер, или выстрел",
+     "authors": [
+      "Lee Child"
+     ],
+     "publishedDate": "2005",
+     "description": "",
+     "isbn": "9785699611485",
+     "coverURL": "https://covers.openlibrary.org/b/id/15179850-L.jpg",
+     "totalPages": 436
+    },
+    {
+     "id": "/books/OL26421370M",
+     "title": "Рассвет",
+     "authors": [
+      "Стефани Майер"
+     ],
+     "publishedDate": "2008",
+     "description": "",
+     "isbn": "9785170584697",
+     "coverURL": "https://covers.openlibrary.org/b/id/12643356-L.jpg",
+     "totalPages": 756
+    },
+    {
+     "id": "/books/OL35692894M",
+     "title": "Яд бесмертия",
      "authors": [
       "Nora Roberts"
      ],
-     "publishedDate": "2004",
+     "publishedDate": "1960",
      "description": "",
-     "isbn": "9785699097821",
-     "coverURL": "https://covers.openlibrary.org/b/id/11371355-L.jpg",
-     "totalPages": 382
-    },
-    {
-     "id": "/books/OL32745101M",
-     "title": "Смерть не имеет лица",
-     "authors": [
-      "Nora Roberts"
-     ],
-     "publishedDate": "1999",
-     "description": "",
-     "isbn": "9785699017836",
-     "coverURL": "https://covers.openlibrary.org/b/id/11371290-L.jpg",
-     "totalPages": 368
-    },
-    {
-     "id": "/books/OL39827101M",
-     "title": "Кошки-мышки",
-     "authors": [
-      "James Patterson"
-     ],
-     "publishedDate": "1997",
-     "description": "",
-     "isbn": "9785170405688",
-     "coverURL": "https://covers.openlibrary.org/b/id/12952974-L.jpg",
-     "totalPages": 451
-    },
-    {
-     "id": "/books/OL12543685M",
-     "title": "Зеленая миля",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1996",
-     "description": "",
-     "isbn": "9785237011579",
-     "coverURL": "https://covers.openlibrary.org/b/id/14651978-L.jpg",
-     "totalPages": 465
-    },
-    {
-     "id": "/works/OL166894W",
-     "title": "Преступление и наказание",
-     "authors": [
-      "Фёдор Достоевский"
-     ],
-     "publishedDate": "1866",
-     "description": "",
-     "isbn": "9781730921827",
-     "coverURL": "https://covers.openlibrary.org/b/id/9411873-L.jpg",
-     "totalPages": 520
+     "isbn": "9780749934088",
+     "coverURL": "https://covers.openlibrary.org/b/id/12390860-L.jpg",
+     "totalPages": 336
     },
     {
      "id": "/books/OL27144540M",
@@ -895,6 +779,115 @@
      "isbn": "9785699584321",
      "coverURL": "https://covers.openlibrary.org/b/id/15268502-L.jpg",
      "totalPages": 383
+    },
+    {
+     "id": "/books/OL40280916M",
+     "title": "Почему не Эванс?",
+     "authors": [
+      "Агата Кристи"
+     ],
+     "publishedDate": "1934",
+     "description": "",
+     "isbn": "9785699812738",
+     "coverURL": "https://covers.openlibrary.org/b/id/12996475-L.jpg",
+     "totalPages": 254
+    },
+    {
+     "id": "/books/OL61726609M",
+     "title": "Знак четырех",
+     "authors": [
+      "Артур Конан Дойл"
+     ],
+     "publishedDate": "1889",
+     "description": "",
+     "isbn": "9798785503373",
+     "coverURL": "https://covers.openlibrary.org/b/id/15216700-L.jpg",
+     "totalPages": 156
+    },
+    {
+     "id": "/books/OL26384183M",
+     "title": "Ангелы и демоны",
+     "authors": [
+      "Дэн Браун"
+     ],
+     "publishedDate": "2000",
+     "description": "",
+     "isbn": "9785170280797",
+     "coverURL": "https://covers.openlibrary.org/b/id/9189643-L.jpg",
+     "totalPages": 575
+    },
+    {
+     "id": "/books/OL29554502M",
+     "title": "Гарри Поттер и Принц-полукровка",
+     "authors": [
+      "J. K. Rowling",
+      "Ediciones Ediciones Rowling"
+     ],
+     "publishedDate": "2005",
+     "description": "",
+     "isbn": "9785389077911",
+     "coverURL": "https://covers.openlibrary.org/b/id/15160742-L.jpg",
+     "totalPages": 623
+    },
+    {
+     "id": "/books/OL32945600M",
+     "title": "Третья девушка",
+     "authors": [
+      "Агата Кристи"
+     ],
+     "publishedDate": "1966",
+     "description": "",
+     "isbn": "9785699966547",
+     "coverURL": "https://covers.openlibrary.org/b/id/11562048-L.jpg",
+     "totalPages": 253
+    },
+    {
+     "id": "/books/OL32945861M",
+     "title": "Парк Горького",
+     "authors": [
+      "Martin Cruz Smith"
+     ],
+     "publishedDate": "1981",
+     "description": "",
+     "isbn": "9785373041898",
+     "coverURL": "https://covers.openlibrary.org/b/id/11562267-L.jpg",
+     "totalPages": 393
+    },
+    {
+     "id": "/books/OL35692892M",
+     "title": "Жертвоприношение",
+     "authors": [
+      "Nora Roberts"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785699019939",
+     "coverURL": "https://covers.openlibrary.org/b/id/12390857-L.jpg",
+     "totalPages": 333
+    },
+    {
+     "id": "/books/OL27131765M",
+     "title": "Темная Лощина",
+     "authors": [
+      "John Connolly"
+     ],
+     "publishedDate": "2000",
+     "description": "",
+     "isbn": "9785699482641",
+     "coverURL": "https://covers.openlibrary.org/b/id/15248378-L.jpg",
+     "totalPages": 441
+    },
+    {
+     "id": "/books/OL26295815M",
+     "title": "Поле смерти",
+     "authors": [
+      "Lee Child"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785699206117",
+     "coverURL": "https://covers.openlibrary.org/b/id/14424762-L.jpg",
+     "totalPages": 500
     },
     {
      "id": "/books/OL25480166M",
@@ -915,236 +908,28 @@
    "source": "openlibrary",
    "books": [
     {
-     "id": "/books/OL27158951M",
-     "title": "Осень патриарха",
-     "authors": [
-      "Gabriel García Márquez",
-      "Gregory Rabassa"
-     ],
-     "publishedDate": "1973",
-     "description": "",
-     "isbn": "9785170734771",
-     "coverURL": "https://covers.openlibrary.org/b/id/14346590-L.jpg",
-     "totalPages": 271
-    },
-    {
-     "id": "/books/OL51153313M",
-     "title": "Плененный принц",
-     "authors": [
-      "C. S. Pacat"
-     ],
-     "publishedDate": "2013",
-     "description": "",
-     "isbn": "9785604629062",
-     "coverURL": "https://covers.openlibrary.org/b/id/14587333-L.jpg",
-     "totalPages": 256
-    },
-    {
-     "id": "/books/OL60959064M",
-     "title": "Хорошо быть тихоней",
-     "authors": [
-      "Stephen Chbosky"
-     ],
-     "publishedDate": "1999",
-     "description": "",
-     "isbn": "9785389061606",
-     "coverURL": "https://covers.openlibrary.org/b/id/15152725-L.jpg",
-     "totalPages": 228
-    },
-    {
-     "id": "/books/OL44897339M",
-     "title": "Все закончится на нас",
-     "authors": [
-      "Колин Гувер"
-     ],
-     "publishedDate": "2012",
-     "description": "",
-     "isbn": "9785041633554",
-     "coverURL": "https://covers.openlibrary.org/b/id/13114830-L.jpg",
-     "totalPages": 384
-    },
-    {
-     "id": "/books/OL26940354M",
-     "title": "Дважды два",
-     "authors": [
-      "Nicholas Sparks"
-     ],
-     "publishedDate": "2016",
-     "description": "",
-     "isbn": "9785171004576",
-     "coverURL": "https://covers.openlibrary.org/b/id/8349529-L.jpg",
-     "totalPages": 499
-    },
-    {
-     "id": "/books/OL23048741M",
-     "title": "Французова Бухта",
-     "authors": [
-      "Д. Дюморье"
-     ],
-     "publishedDate": "1940",
-     "description": "",
-     "isbn": "9785942788179",
-     "coverURL": "https://covers.openlibrary.org/b/id/14543882-L.jpg",
-     "totalPages": 283
-    },
-    {
-     "id": "/books/OL27164950M",
-     "title": "Сладкая боль",
+     "id": "/books/OL27201687M",
+     "title": "Хижина в горах",
      "authors": [
       "Sandra Brown"
-     ],
-     "publishedDate": "1984",
-     "description": "",
-     "isbn": "9785699645916",
-     "coverURL": "https://covers.openlibrary.org/b/id/12699353-L.jpg",
-     "totalPages": 290
-    },
-    {
-     "id": "/books/OL27121022M",
-     "title": "Одиночество простых чисел",
-     "authors": [
-      "Paolo Giordano",
-      "Anna Casassas i Figueras",
-      "Koldo Biguri"
-     ],
-     "publishedDate": "2008",
-     "description": "",
-     "isbn": "9785386015763",
-     "coverURL": "https://covers.openlibrary.org/b/id/5724446-L.jpg",
-     "totalPages": 314
-    },
-    {
-     "id": "/books/OL61135097M",
-     "title": "Божественная комедия",
-     "authors": [
-      "Dante Alighieri"
-     ],
-     "publishedDate": "1472",
-     "description": "",
-     "isbn": "9785389058675",
-     "coverURL": "https://covers.openlibrary.org/b/id/15162608-L.jpg",
-     "totalPages": 503
-    },
-    {
-     "id": "/books/OL48577768M",
-     "title": "Госпожа Бовари",
-     "authors": [
-      "Гюстав Флобер"
-     ],
-     "publishedDate": "1856",
-     "description": "",
-     "isbn": "9782035834133",
-     "coverURL": "https://covers.openlibrary.org/b/id/14362476-L.jpg",
-     "totalPages": 351
-    },
-    {
-     "id": "/books/OL42841377M",
-     "title": "Жажда",
-     "authors": [
-      "Sandra Brown"
-     ],
-     "publishedDate": "1982",
-     "description": "",
-     "isbn": "9785699560264",
-     "coverURL": "https://covers.openlibrary.org/b/id/13012563-L.jpg",
-     "totalPages": 356
-    },
-    {
-     "id": "/books/OL27153644M",
-     "title": "Не присылай цветов",
-     "authors": [
-      "Sandra Brown"
-     ],
-     "publishedDate": "1984",
-     "description": "",
-     "isbn": "9785699644575",
-     "coverURL": "https://covers.openlibrary.org/b/id/12139753-L.jpg",
-     "totalPages": 219
-    },
-    {
-     "id": "/books/OL38564331M",
-     "title": "Чувство и чувствительность",
-     "authors": [
-      "Джейн Остин"
-     ],
-     "publishedDate": "1811",
-     "description": "",
-     "isbn": "9785389067844",
-     "coverURL": "https://covers.openlibrary.org/b/id/12801615-L.jpg",
-     "totalPages": 352
-    },
-    {
-     "id": "/books/OL43545892M",
-     "title": "Нет проблем?",
-     "authors": [
-      "Sandra Brown"
-     ],
-     "publishedDate": "1989",
-     "description": "",
-     "isbn": "9785699026999",
-     "coverURL": "https://covers.openlibrary.org/b/id/14427379-L.jpg",
-     "totalPages": 249
-    },
-    {
-     "id": "/books/OL58382812M",
-     "title": "Дистанция спасения",
-     "authors": [
-      "Samanta Schweblin"
      ],
      "publishedDate": "2014",
      "description": "",
-     "isbn": "9785171061616",
-     "coverURL": "https://covers.openlibrary.org/b/id/14858169-L.jpg",
-     "totalPages": 144
+     "isbn": "9785699841554",
+     "coverURL": "https://covers.openlibrary.org/b/id/12672714-L.jpg",
+     "totalPages": 413
     },
     {
-     "id": "/books/OL34902791M",
-     "title": "Кандид",
+     "id": "/works/OL267096W",
+     "title": "Анна Каренина",
      "authors": [
-      "Вольтер"
+      "Толстой, Лев"
      ],
-     "publishedDate": "1746",
+     "publishedDate": "1876",
      "description": "",
-     "isbn": "9781635376036",
-     "coverURL": "https://covers.openlibrary.org/b/id/12736044-L.jpg",
-     "totalPages": 152
-    },
-    {
-     "id": "/books/OL27135443M",
-     "title": "Дьявол",
-     "authors": [
-      "Sandra Brown",
-      "Renee Raudman"
-     ],
-     "publishedDate": "1987",
-     "description": "",
-     "isbn": "9785227032607",
-     "coverURL": "https://covers.openlibrary.org/b/id/12575013-L.jpg",
-     "totalPages": 253
-    },
-    {
-     "id": "/books/OL43352509M",
-     "title": "Пятьдесят оттенков свободы",
-     "authors": [
-      "E. L. James"
-     ],
-     "publishedDate": "2011",
-     "description": "",
-     "isbn": "9785699791934",
-     "coverURL": "https://covers.openlibrary.org/b/id/14566725-L.jpg",
-     "totalPages": 640
-    },
-    {
-     "id": "/books/OL23049548M",
-     "title": "Вторая жизнь",
-     "authors": [
-      "Агата Кристи"
-     ],
-     "publishedDate": "1929",
-     "description": "",
-     "isbn": "9785227016430",
-     "coverURL": "https://covers.openlibrary.org/b/id/12854305-L.jpg",
-     "totalPages": 378
+     "isbn": "9781511981224",
+     "coverURL": "https://covers.openlibrary.org/b/id/2560652-L.jpg",
+     "totalPages": 656
     },
     {
      "id": "/books/OL32353977M",
@@ -1159,154 +944,222 @@
      "totalPages": 282
     },
     {
-     "id": "/books/OL39198871M",
-     "title": "Французский шелк",
+     "id": "/books/OL38631447M",
+     "title": "Бесплодные земли",
      "authors": [
-      "Sandra Brown"
+      "Стивен Кинг"
      ],
-     "publishedDate": "1745",
+     "publishedDate": "1991",
      "description": "",
-     "isbn": "9785699391721",
-     "coverURL": "https://covers.openlibrary.org/b/id/12829753-L.jpg",
+     "isbn": "9785237014853",
+     "coverURL": "https://covers.openlibrary.org/b/id/14654530-L.jpg",
+     "totalPages": 566
+    },
+    {
+     "id": "/books/OL39485124M",
+     "title": "Прощай, оружие!",
+     "authors": [
+      "Эрнест Хемингуэй"
+     ],
+     "publishedDate": "1929",
+     "description": "",
+     "isbn": "9785170989898",
+     "coverURL": "https://covers.openlibrary.org/b/id/12890382-L.jpg",
+     "totalPages": 332
+    },
+    {
+     "id": "/books/OL45064803M",
+     "title": "Бессердечная",
+     "authors": [
+      "Марисса Мейер"
+     ],
+     "publishedDate": "2000",
+     "description": "",
+     "isbn": "9785171393007",
+     "coverURL": "https://covers.openlibrary.org/b/id/13120910-L.jpg",
      "totalPages": 510
     },
     {
-     "id": "/books/OL35692892M",
-     "title": "Жертвоприношение",
+     "id": "/books/OL23066337M",
+     "title": "Дона Флор и два её мужа",
+     "authors": [
+      "Jorge Leal Amado de Faria"
+     ],
+     "publishedDate": "1966",
+     "description": "",
+     "isbn": "9789750527654",
+     "coverURL": "https://covers.openlibrary.org/b/id/12259863-L.jpg",
+     "totalPages": 534
+    },
+    {
+     "id": "/books/OL35703927M",
+     "title": "Компаньонка",
+     "authors": [
+      "Jayne Ann Krentz"
+     ],
+     "publishedDate": "2004",
+     "description": "",
+     "isbn": "9785171232207",
+     "coverURL": "https://covers.openlibrary.org/b/id/12396706-L.jpg",
+     "totalPages": 409
+    },
+    {
+     "id": "/books/OL27118192M",
+     "title": "Наперекор волне",
      "authors": [
       "Nora Roberts"
      ],
-     "publishedDate": "1997",
+     "publishedDate": "1968",
      "description": "",
-     "isbn": "9785699019939",
-     "coverURL": "https://covers.openlibrary.org/b/id/12390857-L.jpg",
-     "totalPages": 333
-    },
-    {
-     "id": "/books/OL32102654M",
-     "title": "Гордость & предубеждение",
-     "authors": [
-      "Джейн Остин"
-     ],
-     "publishedDate": "1813",
-     "description": "",
-     "isbn": "9785818905679",
-     "coverURL": "https://covers.openlibrary.org/b/id/10759488-L.jpg",
+     "isbn": "9785699377183",
+     "coverURL": "https://covers.openlibrary.org/b/id/11386193-L.jpg",
      "totalPages": 352
     },
     {
-     "id": "/works/OL267174W",
-     "title": "Смерть Ивана Ильича",
+     "id": "/books/OL27164950M",
+     "title": "Сладкая боль",
      "authors": [
-      "Толстой, Лев"
+      "Sandra Brown"
      ],
-     "publishedDate": "1887",
+     "publishedDate": "1984",
      "description": "",
-     "isbn": "9782290348147",
-     "coverURL": "https://covers.openlibrary.org/b/id/419697-L.jpg",
-     "totalPages": 93
-    }
-   ]
-  },
-  "classics": {
-   "title": "Классика",
-   "source": "openlibrary",
-   "books": [
-    {
-     "id": "/works/OL55527W",
-     "title": "Дядя Ваня",
-     "authors": [
-      "Антон Павлович Чехов"
-     ],
-     "publishedDate": "1897",
-     "description": "",
-     "isbn": "9781435635593",
-     "coverURL": "https://covers.openlibrary.org/b/id/903963-L.jpg",
-     "totalPages": 82
+     "isbn": "9785699645916",
+     "coverURL": "https://covers.openlibrary.org/b/id/12699353-L.jpg",
+     "totalPages": 290
     },
     {
-     "id": "/books/OL61041633M",
-     "title": "Отрубленная голова",
+     "id": "/books/OL26940354M",
+     "title": "Дважды два",
      "authors": [
-      "А. Мердок"
+      "Nicholas Sparks"
      ],
-     "publishedDate": "1961",
+     "publishedDate": "2016",
      "description": "",
-     "isbn": "9788420631295",
-     "coverURL": "https://covers.openlibrary.org/b/id/15156621-L.jpg",
-     "totalPages": 248
+     "isbn": "9785171004576",
+     "coverURL": "https://covers.openlibrary.org/b/id/8349529-L.jpg",
+     "totalPages": 499
     },
     {
-     "id": "/works/OL55403W",
-     "title": "Чайка",
+     "id": "/books/OL23066459M",
+     "title": "Дикий мед",
      "authors": [
-      "Антон Павлович Чехов"
+      "Вайолет Уинспир"
      ],
-     "publishedDate": "1915",
+     "publishedDate": "1967",
      "description": "",
-     "isbn": "9781691171798",
-     "coverURL": "https://covers.openlibrary.org/b/id/2050811-L.jpg",
-     "totalPages": 96
+     "isbn": "9785227017352",
+     "coverURL": "https://covers.openlibrary.org/b/id/15247909-L.jpg",
+     "totalPages": 269
     },
     {
-     "id": "/books/OL61050155M",
-     "title": "Море, море",
+     "id": "/books/OL40295155M",
+     "title": "Лолита",
      "authors": [
-      "А. Мердок"
+      "В. Набоков"
      ],
-     "publishedDate": "1978",
+     "publishedDate": "1777",
      "description": "",
-     "isbn": "9785699479269",
-     "coverURL": "https://covers.openlibrary.org/b/id/15158106-L.jpg",
-     "totalPages": 512
+     "isbn": "9785170081936",
+     "coverURL": "https://covers.openlibrary.org/b/id/15217041-L.jpg",
+     "totalPages": 336
     },
     {
-     "id": "/books/OL25585334M",
-     "title": "Голод",
+     "id": "/books/OL43352509M",
+     "title": "Пятьдесят оттенков свободы",
      "authors": [
-      "Knut Hamsun"
+      "E. L. James"
      ],
-     "publishedDate": "1890",
+     "publishedDate": "2011",
      "description": "",
-     "isbn": "9781362811091",
-     "coverURL": "https://covers.openlibrary.org/b/id/10472594-L.jpg",
-     "totalPages": 196
+     "isbn": "9785699791934",
+     "coverURL": "https://covers.openlibrary.org/b/id/14566725-L.jpg",
+     "totalPages": 640
     },
     {
-     "id": "/books/OL35652501M",
-     "title": "Фуэнте Овехуна",
+     "id": "/books/OL27153644M",
+     "title": "Не присылай цветов",
      "authors": [
-      "Lope de Vega"
+      "Sandra Brown"
      ],
-     "publishedDate": "1909",
+     "publishedDate": "1984",
      "description": "",
-     "isbn": "9785446712977",
-     "coverURL": "https://covers.openlibrary.org/b/id/12359152-L.jpg",
-     "totalPages": 158
+     "isbn": "9785699644575",
+     "coverURL": "https://covers.openlibrary.org/b/id/12139753-L.jpg",
+     "totalPages": 219
     },
     {
-     "id": "/books/OL48583987M",
-     "title": "Тесс из рода д'Эрбервиллей",
+     "id": "/books/OL61135097M",
+     "title": "Божественная комедия",
      "authors": [
-      "Т.Гарди"
+      "Dante Alighieri"
      ],
-     "publishedDate": "1707",
+     "publishedDate": "1472",
      "description": "",
-     "isbn": "9780342304790",
-     "coverURL": "https://covers.openlibrary.org/b/id/14365234-L.jpg",
-     "totalPages": 457
+     "isbn": "9785389058675",
+     "coverURL": "https://covers.openlibrary.org/b/id/15162608-L.jpg",
+     "totalPages": 503
     },
     {
-     "id": "/books/OL49835379M",
-     "title": "Наш человек в Гаване",
+     "id": "/books/OL27135491M",
+     "title": "Врата в рай",
      "authors": [
-      "Грэм Грин"
+      "Ан Райс"
      ],
-     "publishedDate": "1958",
+     "publishedDate": "1985",
      "description": "",
-     "isbn": "9785367023978",
-     "coverURL": "https://covers.openlibrary.org/b/id/14542880-L.jpg",
-     "totalPages": 246
+     "isbn": "9785699500994",
+     "coverURL": "https://covers.openlibrary.org/b/id/12899737-L.jpg",
+     "totalPages": 336
+    },
+    {
+     "id": "/books/OL37814101M",
+     "title": "Американская трагедия",
+     "authors": [
+      "Теодор Драйзер"
+     ],
+     "publishedDate": "1900",
+     "description": "",
+     "isbn": "9785699890989",
+     "coverURL": "https://covers.openlibrary.org/b/id/12717903-L.jpg",
+     "totalPages": 784
+    },
+    {
+     "id": "/books/OL38564331M",
+     "title": "Чувство и чувствительность",
+     "authors": [
+      "Джейн Остин"
+     ],
+     "publishedDate": "1811",
+     "description": "",
+     "isbn": "9785389067844",
+     "coverURL": "https://covers.openlibrary.org/b/id/12801615-L.jpg",
+     "totalPages": 352
+    },
+    {
+     "id": "/books/OL35418073M",
+     "title": "Поющие в терновнике",
+     "authors": [
+      "Colleen McCullough",
+      "Colleen McCullough"
+     ],
+     "publishedDate": "1977",
+     "description": "",
+     "isbn": "5843210036",
+     "coverURL": "https://covers.openlibrary.org/b/id/12259901-L.jpg",
+     "totalPages": 597
+    },
+    {
+     "id": "/books/OL27158951M",
+     "title": "Осень патриарха",
+     "authors": [
+      "Gabriel García Márquez",
+      "Gregory Rabassa"
+     ],
+     "publishedDate": "1973",
+     "description": "",
+     "isbn": "9785170734771",
+     "coverURL": "https://covers.openlibrary.org/b/id/14346590-L.jpg",
+     "totalPages": 271
     },
     {
      "id": "/books/OL48577769M",
@@ -1321,28 +1174,70 @@
      "totalPages": 510
     },
     {
-     "id": "/books/OL22822986M",
-     "title": "Хождение по мукам",
+     "id": "/books/OL33026406M",
+     "title": "Убийственный зной",
      "authors": [
-      "Алексей Толстой"
+      "Sandra Brown"
      ],
-     "publishedDate": "1953",
+     "publishedDate": "2004",
      "description": "",
-     "isbn": "9785818901572",
-     "coverURL": "https://covers.openlibrary.org/b/id/13278184-L.jpg",
-     "totalPages": 465
+     "isbn": "9785699405268",
+     "coverURL": "https://covers.openlibrary.org/b/id/11702698-L.jpg",
+     "totalPages": 509
     },
     {
-     "id": "/books/OL15468335M",
-     "title": "Назидательные новеллы",
+     "id": "/books/OL42514762M",
+     "title": "Фактор холода",
      "authors": [
-      "Сервантес"
+      "Sandra Brown"
      ],
-     "publishedDate": "1626",
+     "publishedDate": "2003",
      "description": "",
-     "isbn": "9788484322016",
-     "coverURL": "https://covers.openlibrary.org/b/id/14365232-L.jpg",
-     "totalPages": 320
+     "isbn": "9785699388646",
+     "coverURL": "https://covers.openlibrary.org/b/id/13012294-L.jpg",
+     "totalPages": 443
+    }
+   ]
+  },
+  "classics": {
+   "title": "Классика",
+   "source": "openlibrary",
+   "books": [
+    {
+     "id": "/works/OL272388W",
+     "title": "Архипелаг ГУЛАГ",
+     "authors": [
+      "Александр Солженицын"
+     ],
+     "publishedDate": "1970",
+     "description": "",
+     "isbn": "9780060805036",
+     "coverURL": "https://covers.openlibrary.org/b/id/12715912-L.jpg",
+     "totalPages": 577
+    },
+    {
+     "id": "/books/OL61041633M",
+     "title": "Отрубленная голова",
+     "authors": [
+      "А. Мердок"
+     ],
+     "publishedDate": "1961",
+     "description": "",
+     "isbn": "9788420631295",
+     "coverURL": "https://covers.openlibrary.org/b/id/15156621-L.jpg",
+     "totalPages": 248
+    },
+    {
+     "id": "/books/OL23092310M",
+     "title": "Путушествия Гулливера",
+     "authors": [
+      "Д. Свифт"
+     ],
+     "publishedDate": "1726",
+     "description": "",
+     "isbn": "9785180010346",
+     "coverURL": "https://covers.openlibrary.org/b/id/12728853-L.jpg",
+     "totalPages": 278
     },
     {
      "id": "/works/OL55417W",
@@ -1357,16 +1252,40 @@
      "totalPages": 88
     },
     {
-     "id": "/books/OL16397937M",
-     "title": "Собака на сене",
+     "id": "/books/OL61050155M",
+     "title": "Море, море",
      "authors": [
-      "Lope de Vega"
+      "А. Мердок"
      ],
-     "publishedDate": "1928",
+     "publishedDate": "1978",
      "description": "",
-     "isbn": "9785699008025",
-     "coverURL": "https://covers.openlibrary.org/b/id/12364632-L.jpg",
-     "totalPages": 164
+     "isbn": "9785699479269",
+     "coverURL": "https://covers.openlibrary.org/b/id/15158106-L.jpg",
+     "totalPages": 512
+    },
+    {
+     "id": "/books/OL23308328M",
+     "title": "Крейцерова соната",
+     "authors": [
+      "Лев Толстой"
+     ],
+     "publishedDate": "1880",
+     "description": "",
+     "isbn": "9781523730117",
+     "coverURL": "https://covers.openlibrary.org/b/id/9766366-L.jpg",
+     "totalPages": 144
+    },
+    {
+     "id": "/works/OL55527W",
+     "title": "Дядя Ваня",
+     "authors": [
+      "Антон Павлович Чехов"
+     ],
+     "publishedDate": "1897",
+     "description": "",
+     "isbn": "9781435635593",
+     "coverURL": "https://covers.openlibrary.org/b/id/903963-L.jpg",
+     "totalPages": 82
     },
     {
      "id": "/books/OL26785132M",
@@ -1381,124 +1300,196 @@
      "totalPages": 200
     },
     {
-     "id": "/books/OL48254548M",
-     "title": "Мать. Воспоминания",
+     "id": "/books/OL16397937M",
+     "title": "Собака на сене",
      "authors": [
-      "Максим Горький"
+      "Lope de Vega"
      ],
-     "publishedDate": "1907",
+     "publishedDate": "1928",
      "description": "",
-     "isbn": "9798742473268",
-     "coverURL": "https://covers.openlibrary.org/b/id/14353753-L.jpg",
-     "totalPages": 414
+     "isbn": "9785699008025",
+     "coverURL": "https://covers.openlibrary.org/b/id/12364632-L.jpg",
+     "totalPages": 164
     },
     {
-     "id": "/books/OL48581929M",
-     "title": "Мартин Иден",
-     "authors": [
-      "Джек Лондон"
-     ],
-     "publishedDate": "1908",
-     "description": "",
-     "isbn": "9782070793983",
-     "coverURL": "https://covers.openlibrary.org/b/id/14364469-L.jpg",
-     "totalPages": 411
-    },
-    {
-     "id": "/books/OL27108210M",
-     "title": "Первые люди на Луне",
-     "authors": [
-      "H. G. Wells"
-     ],
-     "publishedDate": "1900",
-     "description": "",
-     "isbn": "9780198705048",
-     "coverURL": "https://covers.openlibrary.org/b/id/8081288-L.jpg",
-     "totalPages": 238
-    },
-    {
-     "id": "/books/OL52765201M",
-     "title": "Луна и шесть пенсов",
-     "authors": [
-      "Сомерсет Моэм"
-     ],
-     "publishedDate": "1919",
-     "description": "",
-     "isbn": "9785171485986",
-     "coverURL": "https://covers.openlibrary.org/b/id/14647804-L.jpg",
-     "totalPages": 238
-    },
-    {
-     "id": "/books/OL48583983M",
-     "title": "Декамерон",
-     "authors": [
-      "Д. Боккаччо"
-     ],
-     "publishedDate": "1516",
-     "description": "",
-     "isbn": "9785280006423",
-     "coverURL": "https://covers.openlibrary.org/b/id/14365230-L.jpg",
-     "totalPages": 574
-    },
-    {
-     "id": "/books/OL32937807M",
-     "title": "Звук и ярость",
-     "authors": [
-      "William Faulkner"
-     ],
-     "publishedDate": "1929",
-     "description": "",
-     "isbn": "9785170720651",
-     "coverURL": "https://covers.openlibrary.org/b/id/11556944-L.jpg",
-     "totalPages": 358
-    },
-    {
-     "id": "/books/OL23081669M",
-     "title": "Под сетью",
+     "id": "/books/OL31953525M",
+     "title": "Дикая роза",
      "authors": [
       "А. Мердок"
      ],
-     "publishedDate": "1954",
+     "publishedDate": "1962",
      "description": "",
-     "isbn": "9785170034925",
-     "coverURL": "https://covers.openlibrary.org/b/id/15156298-L.jpg",
-     "totalPages": 286
+     "isbn": "9785699371570",
+     "coverURL": "https://covers.openlibrary.org/b/id/15156670-L.jpg",
+     "totalPages": 326
     },
     {
-     "id": "/books/OL48581905M",
-     "title": "Домби и сын",
+     "id": "/books/OL48120689M",
+     "title": "Убить пересмешника",
      "authors": [
-      "Ч. Диккенс"
+      "Харпер Ли"
      ],
-     "publishedDate": "1800",
+     "publishedDate": "1960",
      "description": "",
-     "isbn": "9785280000391",
-     "coverURL": "https://covers.openlibrary.org/b/id/14364446-L.jpg",
-     "totalPages": 780
+     "isbn": "9785170835201",
+     "coverURL": "https://covers.openlibrary.org/b/id/14351073-L.jpg",
+     "totalPages": 320
     },
     {
-     "id": "/works/OL258301W",
-     "title": "Доктор Живаго",
+     "id": "/books/OL48583987M",
+     "title": "Тесс из рода д'Эрбервиллей",
      "authors": [
-      "Boris Leonidovich Pasternak"
+      "Т.Гарди"
      ],
-     "publishedDate": "1957",
+     "publishedDate": "1707",
      "description": "",
-     "isbn": "9780895773425",
-     "coverURL": "https://covers.openlibrary.org/b/id/1045432-L.jpg",
-     "totalPages": 559
+     "isbn": "9780342304790",
+     "coverURL": "https://covers.openlibrary.org/b/id/14365234-L.jpg",
+     "totalPages": 457
     },
     {
-     "id": "/books/OL28118234M",
-     "title": "Бра́тья Карама́зовы",
+     "id": "/books/OL23103310M",
+     "title": "Итальянка",
      "authors": [
-      "Фёдор Достоевский"
+      "А. Мердок"
      ],
-     "publishedDate": "1880",
+     "publishedDate": "1964",
      "description": "",
-     "isbn": "9784334751234",
-     "coverURL": "https://covers.openlibrary.org/b/id/9821248-L.jpg",
-     "totalPages": 821
+     "isbn": "9785933812531",
+     "coverURL": "https://covers.openlibrary.org/b/id/13534600-L.jpg",
+     "totalPages": 199
+    },
+    {
+     "id": "/books/OL25585334M",
+     "title": "Голод",
+     "authors": [
+      "Knut Hamsun"
+     ],
+     "publishedDate": "1890",
+     "description": "",
+     "isbn": "9781362811091",
+     "coverURL": "https://covers.openlibrary.org/b/id/10472594-L.jpg",
+     "totalPages": 196
+    },
+    {
+     "id": "/works/OL267174W",
+     "title": "Смерть Ивана Ильича",
+     "authors": [
+      "Толстой, Лев"
+     ],
+     "publishedDate": "1887",
+     "description": "",
+     "isbn": "9782290348147",
+     "coverURL": "https://covers.openlibrary.org/b/id/419697-L.jpg",
+     "totalPages": 93
+    },
+    {
+     "id": "/works/OL43370W",
+     "title": "Отцы и дети",
+     "authors": [
+      "Иван Сергеевич Тургенев"
+     ],
+     "publishedDate": "1867",
+     "description": "",
+     "isbn": "9780451529695",
+     "coverURL": "https://covers.openlibrary.org/b/id/8236420-L.jpg",
+     "totalPages": 247
+    },
+    {
+     "id": "/books/OL62332679M",
+     "title": "Последний из Могикан",
+     "authors": [
+      "James Fenimore Cooper"
+     ],
+     "publishedDate": "1826",
+     "description": "",
+     "isbn": "9798747880955",
+     "coverURL": "https://covers.openlibrary.org/b/id/15239495-L.jpg",
+     "totalPages": 418
+    },
+    {
+     "id": "/works/OL55403W",
+     "title": "Чайка",
+     "authors": [
+      "Антон Павлович Чехов"
+     ],
+     "publishedDate": "1915",
+     "description": "",
+     "isbn": "9786055715779",
+     "coverURL": "https://covers.openlibrary.org/b/id/2050811-L.jpg",
+     "totalPages": 96
+    },
+    {
+     "id": "/books/OL40295417M",
+     "title": "Мост в Терабитию",
+     "authors": [
+      "Katherine Paterson"
+     ],
+     "publishedDate": "1972",
+     "description": "",
+     "isbn": "9785389094857",
+     "coverURL": "https://covers.openlibrary.org/b/id/12999701-L.jpg",
+     "totalPages": 152
+    },
+    {
+     "id": "/books/OL48583950M",
+     "title": "Капитан Фракасс",
+     "authors": [
+      "Теофиль Готье"
+     ],
+     "publishedDate": "1860",
+     "description": "",
+     "isbn": "9780594022572",
+     "coverURL": "https://covers.openlibrary.org/b/id/14365199-L.jpg",
+     "totalPages": 452
+    },
+    {
+     "id": "/books/OL23001527M",
+     "title": "Финансист",
+     "authors": [
+      "Теодор Драйзер"
+     ],
+     "publishedDate": "1912",
+     "description": "",
+     "isbn": "9785237017571",
+     "coverURL": "https://covers.openlibrary.org/b/id/12029126-L.jpg",
+     "totalPages": 524
+    },
+    {
+     "id": "/books/OL22957228M",
+     "title": "Ребекка",
+     "authors": [
+      "Д. Дюморье"
+     ],
+     "publishedDate": "1938",
+     "description": "",
+     "isbn": "9785859650132",
+     "coverURL": "https://covers.openlibrary.org/b/id/14543878-L.jpg",
+     "totalPages": 386
+    },
+    {
+     "id": "/books/OL15468335M",
+     "title": "Назидательные новеллы",
+     "authors": [
+      "Сервантес"
+     ],
+     "publishedDate": "1626",
+     "description": "",
+     "isbn": "9780300125863",
+     "coverURL": "https://covers.openlibrary.org/b/id/14365232-L.jpg",
+     "totalPages": 320
+    },
+    {
+     "id": "/books/OL47259673M",
+     "title": "Приключения Робинзона Крузо",
+     "authors": [
+      "Д. Дефо"
+     ],
+     "publishedDate": "1686",
+     "description": "",
+     "isbn": "9789663120454",
+     "coverURL": "https://covers.openlibrary.org/b/id/13709108-L.jpg",
+     "totalPages": 274
     }
    ]
   },
@@ -1506,18 +1497,6 @@
    "title": "Нон-фикшн",
    "source": "curated",
    "books": [
-    {
-     "id": "novely-curated/b1ab1ce466678f73",
-     "title": "Письма астрофизика",
-     "authors": [
-      "Нил Деграсс Тайсон"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
     {
      "id": "novely-curated/7768cb8f9544c144",
      "title": "Гормоны счастья",
@@ -1531,178 +1510,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/1b6c69d774bb0486",
-     "title": "Слово живое и мёртвое",
+     "id": "novely-curated/fd4c51bc8cc1c12f",
+     "title": "Бессмертная жизнь Генриетты Лакс",
      "authors": [
-      "Нора Галь"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/35d80f71877bfe71",
-     "title": "Зачем мы спим. Новая наука о сне и сновидениях",
-     "authors": [
-      "Мэтью Уолкер"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/50e70b25d8478607",
-     "title": "Физика невозможного",
-     "authors": [
-      "Митио Каку"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/05f4b9f67327863d",
-     "title": "Мозг. Ваша личная история",
-     "authors": [
-      "Дэвид Иглмен"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/83afd3d5c9433833",
-     "title": "Краткая история почти всего на свете",
-     "authors": [
-      "Билл Брайсон"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/f994fb43b38ebd61",
-     "title": "Человек, который принял жену за шляпу",
-     "authors": [
-      "Оливер Сакс"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/110a7acf334a4622",
-     "title": "Почему у зебр не бывает инфаркта",
-     "authors": [
-      "Роберт Сапольски"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/20742f512ee6f7cf",
-     "title": "Будущее разума",
-     "authors": [
-      "Митио Каку"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/c5eefd33b987b97d",
-     "title": "Живой как жизнь",
-     "authors": [
-      "Корней Чуковский"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/c993371ae202bbda",
-     "title": "Тело. Руководство пользователя",
-     "authors": [
-      "Билл Брайсон"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/fb161fc253745d1e",
-     "title": "Байки из грота",
-     "authors": [
-      "Станислав Дробышевский"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/7b7ac4f33137443d",
-     "title": "Кризис",
-     "authors": [
-      "Джаред Даймонд"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/706106d6806231fe",
-     "title": "SPQR. История Древнего Рима",
-     "authors": [
-      "Мэри Бирд"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/4525a18d3b6bc05c",
-     "title": "Мир, полный демонов",
-     "authors": [
-      "Карл Саган"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/712c986ee687fdcc",
-     "title": "Гиперпространство",
-     "authors": [
-      "Митио Каку"
+      "Ребекка Склут"
      ],
      "publishedDate": "",
      "description": "",
@@ -1723,10 +1534,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/1f0a6162273bd6be",
-     "title": "Апология математики",
+     "id": "novely-curated/c5eefd33b987b97d",
+     "title": "Живой как жизнь",
      "authors": [
-      "Владимир Успенский"
+      "Корней Чуковский"
      ],
      "publishedDate": "",
      "description": "",
@@ -1735,10 +1546,46 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/a9af98eaad685bec",
-     "title": "Паразит — царь природы",
+     "id": "novely-curated/4525a18d3b6bc05c",
+     "title": "Мир, полный демонов",
      "authors": [
-      "Карл Циммер"
+      "Карл Саган"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/964aeb92c7fc7c0a",
+     "title": "Краткие ответы на большие вопросы",
+     "authors": [
+      "Стивен Хокинг"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/83afd3d5c9433833",
+     "title": "Краткая история почти всего на свете",
+     "authors": [
+      "Билл Брайсон"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/05f4b9f67327863d",
+     "title": "Мозг. Ваша личная история",
+     "authors": [
+      "Дэвид Иглмен"
      ],
      "publishedDate": "",
      "description": "",
@@ -1759,10 +1606,130 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/5364e2d79738f279",
-     "title": "История Земли",
+     "id": "novely-curated/1b6c69d774bb0486",
+     "title": "Слово живое и мёртвое",
      "authors": [
-      "Роберт Хейзен"
+      "Нора Галь"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/6c96792a23b9f079",
+     "title": "Эволюция: Триумф идеи",
+     "authors": [
+      "Карл Циммер"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/10346162d2b0f51a",
+     "title": "От двух до пяти",
+     "authors": [
+      "Корней Чуковский"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/dc5addd484a89ade",
+     "title": "Биология добра и зла",
+     "authors": [
+      "Роберт Сапольски"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/7b7ac4f33137443d",
+     "title": "Кризис",
+     "authors": [
+      "Джаред Даймонд"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/210b9729c89920a4",
+     "title": "Происхождение видов",
+     "authors": [
+      "Чарльз Дарвин"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/bd3ccd50374dc2b1",
+     "title": "Маленькая всемирная история",
+     "authors": [
+      "Эрнст Гомбрих"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/706106d6806231fe",
+     "title": "SPQR. История Древнего Рима",
+     "authors": [
+      "Мэри Бирд"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/50e70b25d8478607",
+     "title": "Физика невозможного",
+     "authors": [
+      "Митио Каку"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/20742f512ee6f7cf",
+     "title": "Будущее разума",
+     "authors": [
+      "Митио Каку"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/b1ab1ce466678f73",
+     "title": "Письма астрофизика",
+     "authors": [
+      "Нил Деграсс Тайсон"
      ],
      "publishedDate": "",
      "description": "",
@@ -1783,10 +1750,34 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/210b9729c89920a4",
-     "title": "Происхождение видов",
+     "id": "novely-curated/f994fb43b38ebd61",
+     "title": "Человек, который принял жену за шляпу",
      "authors": [
-      "Чарльз Дарвин"
+      "Оливер Сакс"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/45fd4a6390470220",
+     "title": "Космос",
+     "authors": [
+      "Карл Саган"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/ea3b87687f98def2",
+     "title": "Занимательная физика",
+     "authors": [
+      "Яков Перельман"
      ],
      "publishedDate": "",
      "description": "",
@@ -1801,129 +1792,16 @@
    "source": "openlibrary",
    "books": [
     {
-     "id": "/books/OL37738387M",
-     "title": "Жук в муравейнике",
+     "id": "/books/OL22940972M",
+     "title": "Творец сновидений",
      "authors": [
-      "Аркадий Стругацкий",
-      "Борис Стругацкий",
-      "Arkady and Boris Strugatsky"
+      "Роджер Желязны"
      ],
-     "publishedDate": "1980",
+     "publishedDate": "1966",
      "description": "",
-     "isbn": "9785170524525",
-     "coverURL": "https://covers.openlibrary.org/b/id/12655541-L.jpg",
-     "totalPages": 251
-    },
-    {
-     "id": "/books/OL9044529M",
-     "title": "Гарри Поттер и узник Азкабана",
-     "authors": [
-      "Джоан Роулинг"
-     ],
-     "publishedDate": "1999",
-     "description": "",
-     "isbn": "9785353003700",
-     "coverURL": "https://covers.openlibrary.org/b/id/12728909-L.jpg",
-     "totalPages": 416
-    },
-    {
-     "id": "/books/OL35662059M",
-     "title": "Паутина жизни",
-     "authors": [
-      "Fritjof Capra",
-      "Michael Prichard"
-     ],
-     "publishedDate": "1996",
-     "description": "",
-     "isbn": "9785344002514",
-     "coverURL": "https://covers.openlibrary.org/b/id/12367621-L.jpg",
-     "totalPages": 336
-    },
-    {
-     "id": "/books/OL23095641M",
-     "title": "Так говорил... Лем",
-     "authors": [
-      "Станислав Лем"
-     ],
-     "publishedDate": "1981",
-     "description": "",
-     "isbn": "9785170371075",
-     "coverURL": "https://covers.openlibrary.org/b/id/12911035-L.jpg",
-     "totalPages": 185
-    },
-    {
-     "id": "/books/OL23019830M",
-     "title": "Акадимия и Империя",
-     "authors": [
-      "Isaac Asimov"
-     ],
-     "publishedDate": "1950",
-     "description": "",
-     "isbn": "9785040033089",
-     "coverURL": "https://covers.openlibrary.org/b/id/15177611-L.jpg",
-     "totalPages": 607
-    },
-    {
-     "id": "/books/OL27098420M",
-     "title": "Пикник на обочине",
-     "authors": [
-      "Аркадий Стругацкий",
-      "Борис Стругацкий",
-      "Arkady and Boris Strugatsky"
-     ],
-     "publishedDate": "1977",
-     "description": "",
-     "isbn": "9789666963461",
-     "coverURL": "https://covers.openlibrary.org/b/id/15232311-L.jpg",
-     "totalPages": 194
-    },
-    {
-     "id": "/books/OL26330917M",
-     "title": "Четвертое измерение",
-     "authors": [
-      "Isaac Asimov"
-     ],
-     "publishedDate": "1964",
-     "description": "",
-     "isbn": "9785952422629",
-     "coverURL": "https://covers.openlibrary.org/b/id/9302124-L.jpg",
-     "totalPages": 204
-    },
-    {
-     "id": "/books/OL39486867M",
-     "title": "Чарли и большой стеклянный фуникулёр",
-     "authors": [
-      "Roald Dahl"
-     ],
-     "publishedDate": "1972",
-     "description": "",
-     "isbn": "9785353018117",
-     "coverURL": "https://covers.openlibrary.org/b/id/12894968-L.jpg",
-     "totalPages": 176
-    },
-    {
-     "id": "/books/OL23011656M",
-     "title": "Иов, или, Осмеяние справедливости",
-     "authors": [
-      "Robert A. Heinlein"
-     ],
-     "publishedDate": "1795",
-     "description": "",
-     "isbn": "9785792106000",
-     "coverURL": "https://covers.openlibrary.org/b/id/14630749-L.jpg",
-     "totalPages": 372
-    },
-    {
-     "id": "/books/OL51723839M",
-     "title": "Земля пребывает вовеки",
-     "authors": [
-      "George Rippey Stewart"
-     ],
-     "publishedDate": "1949",
-     "description": "",
-     "isbn": "9785866430093",
-     "coverURL": "https://covers.openlibrary.org/b/id/8310472-L.jpg",
-     "totalPages": 368
+     "isbn": "9785870220116",
+     "coverURL": "https://covers.openlibrary.org/b/id/15116123-L.jpg",
+     "totalPages": 159
     },
     {
      "id": "/books/OL35725157M",
@@ -1940,78 +1818,6 @@
      "totalPages": 416
     },
     {
-     "id": "/books/OL51723838M",
-     "title": "На берегу",
-     "authors": [
-      "Nevil Shute"
-     ],
-     "publishedDate": "1936",
-     "description": "",
-     "isbn": "9785170702626",
-     "coverURL": "https://covers.openlibrary.org/b/id/14630167-L.jpg",
-     "totalPages": 293
-    },
-    {
-     "id": "/books/OL26457807M",
-     "title": "Игра Эндера",
-     "authors": [
-      "Orson Scott Card"
-     ],
-     "publishedDate": "1985",
-     "description": "",
-     "isbn": "9785389065819",
-     "coverURL": "https://covers.openlibrary.org/b/id/8186417-L.jpg",
-     "totalPages": 352
-    },
-    {
-     "id": "/books/OL58497090M",
-     "title": "Кентуки",
-     "authors": [
-      "Samanta Schweblin"
-     ],
-     "publishedDate": "2014",
-     "description": "",
-     "isbn": "9785171129323",
-     "coverURL": "https://covers.openlibrary.org/b/id/14860971-L.jpg",
-     "totalPages": 256
-    },
-    {
-     "id": "/books/OL22940972M",
-     "title": "Творец сновидений",
-     "authors": [
-      "Роджер Желязны"
-     ],
-     "publishedDate": "1966",
-     "description": "",
-     "isbn": "9785870220116",
-     "coverURL": "https://covers.openlibrary.org/b/id/15116123-L.jpg",
-     "totalPages": 159
-    },
-    {
-     "id": "/books/OL27298320M",
-     "title": "Пробужденные фурии",
-     "authors": [
-      "Ричард Морган"
-     ],
-     "publishedDate": "2005",
-     "description": "",
-     "isbn": "9785170990863",
-     "coverURL": "https://covers.openlibrary.org/b/id/14856013-L.jpg",
-     "totalPages": 560
-    },
-    {
-     "id": "/books/OL27119241M",
-     "title": "Химера",
-     "authors": [
-      "Tess Gerritsen"
-     ],
-     "publishedDate": "1999",
-     "description": "",
-     "isbn": "9785986971384",
-     "coverURL": "https://covers.openlibrary.org/b/id/15286241-L.jpg",
-     "totalPages": 400
-    },
-    {
      "id": "/books/OL37874680M",
      "title": "451° по Фаренгейту",
      "authors": [
@@ -2024,28 +1830,76 @@
      "totalPages": 894
     },
     {
-     "id": "/books/OL61173945M",
-     "title": "Гиперион",
+     "id": "/books/OL25448733M",
+     "title": "Лед",
      "authors": [
-      "Дан Симънс"
+      "Anna Kavan"
      ],
-     "publishedDate": "1989",
+     "publishedDate": "1967",
      "description": "",
-     "isbn": "9785881963873",
-     "coverURL": "https://covers.openlibrary.org/b/id/15164596-L.jpg",
-     "totalPages": 489
+     "isbn": "9780720612684",
+     "coverURL": "https://covers.openlibrary.org/b/id/7284083-L.jpg",
+     "totalPages": 158
     },
     {
-     "id": "/books/OL36646702M",
-     "title": "Зеленый Дом",
+     "id": "/books/OL23084850M",
+     "title": "Метро 2033",
      "authors": [
-      "Mario Vargas Llosa"
+      "Dmitriĭ Glukhovskiĭ"
      ],
-     "publishedDate": "1966",
+     "publishedDate": "2007",
      "description": "",
-     "isbn": "9785352004678",
-     "coverURL": "https://covers.openlibrary.org/b/id/12539426-L.jpg",
-     "totalPages": 428
+     "isbn": "9785903396030",
+     "coverURL": "https://covers.openlibrary.org/b/id/10470807-L.jpg",
+     "totalPages": 399
+    },
+    {
+     "id": "/books/OL51723839M",
+     "title": "Земля пребывает вовеки",
+     "authors": [
+      "George Rippey Stewart"
+     ],
+     "publishedDate": "1949",
+     "description": "",
+     "isbn": "9785866430093",
+     "coverURL": "https://covers.openlibrary.org/b/id/8310472-L.jpg",
+     "totalPages": 368
+    },
+    {
+     "id": "/books/OL12536922M",
+     "title": "Гражданская кампания",
+     "authors": [
+      "Lois McMaster Bujold"
+     ],
+     "publishedDate": "1999",
+     "description": "",
+     "isbn": "9785170031443",
+     "coverURL": "https://covers.openlibrary.org/b/id/12393790-L.jpg",
+     "totalPages": 416
+    },
+    {
+     "id": "/books/OL12537634M",
+     "title": "Как писать книги",
+     "authors": [
+      "Стивен Кинг"
+     ],
+     "publishedDate": "1999",
+     "description": "",
+     "isbn": "9785170077779",
+     "coverURL": "https://covers.openlibrary.org/b/id/9255888-L.jpg",
+     "totalPages": 288
+    },
+    {
+     "id": "/books/OL48122599M",
+     "title": "Аэлита",
+     "authors": [
+      "Алексей Толстой"
+     ],
+     "publishedDate": "1923",
+     "description": "",
+     "isbn": "9786058063495",
+     "coverURL": "https://covers.openlibrary.org/b/id/14352355-L.jpg",
+     "totalPages": 227
     },
     {
      "id": "/books/OL32112415M",
@@ -2060,6 +1914,42 @@
      "totalPages": 136
     },
     {
+     "id": "/books/OL23095641M",
+     "title": "Так говорил... Лем",
+     "authors": [
+      "Станислав Лем"
+     ],
+     "publishedDate": "1981",
+     "description": "",
+     "isbn": "9785170371075",
+     "coverURL": "https://covers.openlibrary.org/b/id/12911035-L.jpg",
+     "totalPages": 185
+    },
+    {
+     "id": "/books/OL27177756M",
+     "title": "Последний вечер",
+     "authors": [
+      "Sandra Brown"
+     ],
+     "publishedDate": "1983",
+     "description": "",
+     "isbn": "9785699726783",
+     "coverURL": "https://covers.openlibrary.org/b/id/10827362-L.jpg",
+     "totalPages": 205
+    },
+    {
+     "id": "/books/OL37856334M",
+     "title": "Метро 2033",
+     "authors": [
+      "Дмитрий Глуховский"
+     ],
+     "publishedDate": "2007",
+     "description": "",
+     "isbn": "9785903396092",
+     "coverURL": "https://covers.openlibrary.org/b/id/12731903-L.jpg",
+     "totalPages": 544
+    },
+    {
      "id": "/books/OL27178160M",
      "title": "Парень из Колорадо",
      "authors": [
@@ -2072,45 +1962,126 @@
      "totalPages": 184
     },
     {
-     "id": "/books/OL23003665M",
-     "title": "Курсанты Академии",
+     "id": "/books/OL45667604M",
+     "title": "Хоббит",
      "authors": [
-      "Martin H. Greenberg",
-      "Pamela Sargent",
-      "Robert Silverberg",
-      "Edward Wellen",
-      "Harry Turtledove",
-      "Connie Willis",
-      "George Alec Effinger",
-      "Mike Resnick",
-      "Barry N. Malzberg",
-      "Sheila Finch",
-      "Frederik Pohl",
-      "Poul Anderson",
-      "George Zebrowski",
-      "Robert Sheckley",
-      "Edward D. Hoch",
-      "Hal Clement",
-      "Harry Harrison",
-      "Orson Scott Card"
+      "J.R.R. Tolkien"
      ],
-     "publishedDate": "1989",
+     "publishedDate": "1937",
      "description": "",
-     "isbn": "9785699013098",
-     "coverURL": "https://covers.openlibrary.org/b/id/15170348-L.jpg",
-     "totalPages": 488
+     "isbn": "9785878600125",
+     "coverURL": "https://covers.openlibrary.org/b/id/14626140-L.jpg",
+     "totalPages": 310
     },
     {
-     "id": "/works/OL10215W",
-     "title": "Мы",
+     "id": "/books/OL38217962M",
+     "title": "Пир стервятников",
      "authors": [
-      "Евгений Иванович Замятин"
+      "Джордж Мартин"
      ],
-     "publishedDate": "1924",
+     "publishedDate": "2005",
      "description": "",
-     "isbn": "9786074570649",
-     "coverURL": "https://covers.openlibrary.org/b/id/5484189-L.jpg",
-     "totalPages": 224
+     "isbn": "9785170795895",
+     "coverURL": "https://covers.openlibrary.org/b/id/12767185-L.jpg",
+     "totalPages": 800
+    },
+    {
+     "id": "/books/OL26278860M",
+     "title": "Станислав",
+     "authors": [
+      "Станислав Лем"
+     ],
+     "publishedDate": "1979",
+     "description": "",
+     "isbn": "9785170403004",
+     "coverURL": "https://covers.openlibrary.org/b/id/7948548-L.jpg",
+     "totalPages": 378
+    },
+    {
+     "id": "/books/OL12543794M",
+     "title": "Осколки чести. Барраяр",
+     "authors": [
+      "Lois McMaster Bujold"
+     ],
+     "publishedDate": "1996",
+     "description": "",
+     "isbn": "9785237027464",
+     "coverURL": "https://covers.openlibrary.org/b/id/409551-L.jpg",
+     "totalPages": 600
+    },
+    {
+     "id": "/books/OL61131157M",
+     "title": "Задача трёх тел",
+     "authors": [
+      "Лю Цысинь"
+     ],
+     "publishedDate": "2008",
+     "description": "",
+     "isbn": "9785041619015",
+     "coverURL": "https://covers.openlibrary.org/b/id/15162422-L.jpg",
+     "totalPages": 416
+    },
+    {
+     "id": "/books/OL27323742M",
+     "title": "Звёздные Войны. Катализатор",
+     "authors": [
+      "James Luceno"
+     ],
+     "publishedDate": "2016",
+     "description": "",
+     "isbn": "9785389125452",
+     "coverURL": "https://covers.openlibrary.org/b/id/8790666-L.jpg",
+     "totalPages": 432
+    },
+    {
+     "id": "/books/OL15445384M",
+     "title": "Заводной Апельсин",
+     "authors": [
+      "Энтони Бёрджесс"
+     ],
+     "publishedDate": "1962",
+     "description": "",
+     "isbn": "9785280023703",
+     "coverURL": "https://covers.openlibrary.org/b/id/14431060-L.jpg",
+     "totalPages": 192
+    },
+    {
+     "id": "/books/OL27121004M",
+     "title": "Зависть",
+     "authors": [
+      "Sandra Brown"
+     ],
+     "publishedDate": "2001",
+     "description": "",
+     "isbn": "9785699403950",
+     "coverURL": "https://covers.openlibrary.org/b/id/13318993-L.jpg",
+     "totalPages": 549
+    },
+    {
+     "id": "/books/OL37738387M",
+     "title": "Жук в муравейнике",
+     "authors": [
+      "Аркадий Стругацкий",
+      "Борис Стругацкий",
+      "Arkady and Boris Strugatsky"
+     ],
+     "publishedDate": "1980",
+     "description": "",
+     "isbn": "9785170524525",
+     "coverURL": "https://covers.openlibrary.org/b/id/12655541-L.jpg",
+     "totalPages": 251
+    },
+    {
+     "id": "/books/OL60296667M",
+     "title": "Умирающий свет",
+     "authors": [
+      "Джордж Мартин"
+     ],
+     "publishedDate": "1977",
+     "description": "",
+     "isbn": "9785170846108",
+     "coverURL": "https://covers.openlibrary.org/b/id/15126844-L.jpg",
+     "totalPages": 344
     }
    ]
   },
@@ -2118,6 +2089,42 @@
    "title": "Триллеры",
    "source": "openlibrary",
    "books": [
+    {
+     "id": "/books/OL27298320M",
+     "title": "Пробужденные фурии",
+     "authors": [
+      "Ричард Морган"
+     ],
+     "publishedDate": "2005",
+     "description": "",
+     "isbn": "9785170990863",
+     "coverURL": "https://covers.openlibrary.org/b/id/14856013-L.jpg",
+     "totalPages": 560
+    },
+    {
+     "id": "/books/OL32745101M",
+     "title": "Смерть не имеет лица",
+     "authors": [
+      "Nora Roberts"
+     ],
+     "publishedDate": "1999",
+     "description": "",
+     "isbn": "9785699017836",
+     "coverURL": "https://covers.openlibrary.org/b/id/11371290-L.jpg",
+     "totalPages": 368
+    },
+    {
+     "id": "/books/OL26354654M",
+     "title": "Парк Юрского периода",
+     "authors": [
+      "Michael Crichton"
+     ],
+     "publishedDate": "1990",
+     "description": "",
+     "isbn": "9785040072491",
+     "coverURL": "https://covers.openlibrary.org/b/id/8748992-L.jpg",
+     "totalPages": 450
+    },
     {
      "id": "/books/OL39823300M",
      "title": "Дурная кровь",
@@ -2132,117 +2139,6 @@
      "totalPages": 944
     },
     {
-     "id": "/books/OL9045576M",
-     "title": "Последнее континент",
-     "authors": [
-      "Terry Pratchett"
-     ],
-     "publishedDate": "1998",
-     "description": "",
-     "isbn": "9785699128419",
-     "coverURL": "https://covers.openlibrary.org/b/id/13046480-L.jpg",
-     "totalPages": 406
-    },
-    {
-     "id": "/books/OL26421364M",
-     "title": "Шут",
-     "authors": [
-      "James Patterson",
-      "Andrew Gross"
-     ],
-     "publishedDate": "2003",
-     "description": "",
-     "isbn": "9785170377435",
-     "coverURL": "https://covers.openlibrary.org/b/id/13156002-L.jpg",
-     "totalPages": 471
-    },
-    {
-     "id": "/books/OL36689356M",
-     "title": "Цифровая крепость",
-     "authors": [
-      "Дэн Браун"
-     ],
-     "publishedDate": "1998",
-     "description": "",
-     "isbn": "9785170137763",
-     "coverURL": "https://covers.openlibrary.org/b/id/13397327-L.jpg",
-     "totalPages": 447
-    },
-    {
-     "id": "/books/OL61751934M",
-     "title": "Дело о наезде",
-     "authors": [
-      "Джеймс Хедли Чейз"
-     ],
-     "publishedDate": "1958",
-     "description": "",
-     "isbn": "9785040008759",
-     "coverURL": "https://covers.openlibrary.org/b/id/15217330-L.jpg",
-     "totalPages": 260
-    },
-    {
-     "id": "/books/OL38560847M",
-     "title": "Двое одиноких",
-     "authors": [
-      "Sandra Brown"
-     ],
-     "publishedDate": "1987",
-     "description": "",
-     "isbn": "9785227052070",
-     "coverURL": "https://covers.openlibrary.org/b/id/12796032-L.jpg",
-     "totalPages": 282
-    },
-    {
-     "id": "/books/OL32775949M",
-     "title": "Американская пастораль",
-     "authors": [
-      "Рот, Ф"
-     ],
-     "publishedDate": "1997",
-     "description": "",
-     "isbn": "9785837004544",
-     "coverURL": "https://covers.openlibrary.org/b/id/11408148-L.jpg",
-     "totalPages": 432
-    },
-    {
-     "id": "/books/OL37851242M",
-     "title": "Дымовая завеса",
-     "authors": [
-      "Sandra Brown"
-     ],
-     "publishedDate": "2008",
-     "description": "",
-     "isbn": "9785699445424",
-     "coverURL": "https://covers.openlibrary.org/b/id/12728846-L.jpg",
-     "totalPages": 398
-    },
-    {
-     "id": "/books/OL22938944M",
-     "title": "Достопочтенный школяр",
-     "authors": [
-      "Джон Ле Карре"
-     ],
-     "publishedDate": "1977",
-     "description": "",
-     "isbn": "9785702702179",
-     "coverURL": "https://covers.openlibrary.org/b/id/8439384-L.jpg",
-     "totalPages": 576
-    },
-    {
-     "id": "/books/OL37794363M",
-     "title": "Мистер Мерседес",
-     "authors": [
-      "Stephen King",
-      "Stephen king",
-      "Ingah Mikhaʼeli"
-     ],
-     "publishedDate": "2013",
-     "description": "",
-     "isbn": "9785170853120",
-     "coverURL": "https://covers.openlibrary.org/b/id/14654052-L.jpg",
-     "totalPages": 484
-    },
-    {
      "id": "/books/OL12584700M",
      "title": "Краем глаза",
      "authors": [
@@ -2255,238 +2151,16 @@
      "totalPages": 729
     },
     {
-     "id": "/books/OL26295815M",
-     "title": "Поле смерти",
-     "authors": [
-      "Lee Child"
-     ],
-     "publishedDate": "1997",
-     "description": "",
-     "isbn": "9785699206117",
-     "coverURL": "https://covers.openlibrary.org/b/id/14424762-L.jpg",
-     "totalPages": 500
-    },
-    {
-     "id": "/books/OL23049568M",
-     "title": "Благие намерения",
-     "authors": [
-      "Агата Кристи"
-     ],
-     "publishedDate": "1953",
-     "description": "",
-     "isbn": "9785227016447",
-     "coverURL": "https://covers.openlibrary.org/b/id/13675947-L.jpg",
-     "totalPages": 208
-    },
-    {
-     "id": "/books/OL32945861M",
-     "title": "Парк Горького",
-     "authors": [
-      "Martin Cruz Smith"
-     ],
-     "publishedDate": "1981",
-     "description": "",
-     "isbn": "9785373041898",
-     "coverURL": "https://covers.openlibrary.org/b/id/11562267-L.jpg",
-     "totalPages": 393
-    },
-    {
-     "id": "/books/OL27201687M",
-     "title": "Хижина в горах",
+     "id": "/books/OL37814664M",
+     "title": "Заложница",
      "authors": [
       "Sandra Brown"
      ],
-     "publishedDate": "2014",
+     "publishedDate": "2000",
      "description": "",
-     "isbn": "9785699841554",
-     "coverURL": "https://covers.openlibrary.org/b/id/12672714-L.jpg",
-     "totalPages": 413
-    },
-    {
-     "id": "/books/OL26965788M",
-     "title": "Фикс",
-     "authors": [
-      "David Baldacci"
-     ],
-     "publishedDate": "2017",
-     "description": "",
-     "isbn": "9785040909957",
-     "coverURL": "https://covers.openlibrary.org/b/id/12659834-L.jpg",
-     "totalPages": 477
-    },
-    {
-     "id": "/books/OL47313617M",
-     "title": "Человек, который умер дважды",
-     "authors": [
-      "Richard Osman"
-     ],
-     "publishedDate": "2019",
-     "description": "",
-     "isbn": "9785001951759",
-     "coverURL": "https://covers.openlibrary.org/b/id/13778912-L.jpg",
-     "totalPages": 466
-    },
-    {
-     "id": "/books/OL26368854M",
-     "title": "Долорес Клейборн",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1992",
-     "description": "",
-     "isbn": "9785237013757",
-     "coverURL": "https://covers.openlibrary.org/b/id/14651976-L.jpg",
-     "totalPages": 307
-    },
-    {
-     "id": "/books/OL26369169M",
-     "title": "Худеющий",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1984",
-     "description": "",
-     "isbn": "9785237012200",
-     "coverURL": "https://covers.openlibrary.org/b/id/14651977-L.jpg",
-     "totalPages": 318
-    },
-    {
-     "id": "/books/OL45991366M",
-     "title": "Джек Ричер, или Личный интерес",
-     "authors": [
-      "Lee Child"
-     ],
-     "publishedDate": "2014",
-     "description": "",
-     "isbn": "9785699906048",
-     "coverURL": "https://covers.openlibrary.org/b/id/14425113-L.jpg",
-     "totalPages": 432
-    },
-    {
-     "id": "/books/OL26951725M",
-     "title": "Победитель",
-     "authors": [
-      "David Baldacci"
-     ],
-     "publishedDate": "1997",
-     "description": "",
-     "isbn": "9785040890866",
-     "coverURL": "https://covers.openlibrary.org/b/id/12817004-L.jpg",
-     "totalPages": 541
-    },
-    {
-     "id": "/books/OL38631447M",
-     "title": "Бесплодные земли",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1991",
-     "description": "",
-     "isbn": "9785237014853",
-     "coverURL": "https://covers.openlibrary.org/b/id/14654530-L.jpg",
-     "totalPages": 566
-    },
-    {
-     "id": "/books/OL22946106M",
-     "title": "Берлинские похороны",
-     "authors": [
-      "Лен Дейтон"
-     ],
-     "publishedDate": "1743",
-     "description": "",
-     "isbn": "9785700101196",
-     "coverURL": "https://covers.openlibrary.org/b/id/15203468-L.jpg",
-     "totalPages": 312
-    },
-    {
-     "id": "/books/OL53203058M",
-     "title": "Колдун и кристалл",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1997",
-     "description": "",
-     "isbn": "9785237008128",
-     "coverURL": "https://covers.openlibrary.org/b/id/14656068-L.jpg",
-     "totalPages": 718
-    }
-   ]
-  },
-  "horror": {
-   "title": "Ужасы",
-   "source": "openlibrary",
-   "books": [
-    {
-     "id": "/books/OL32602771M",
-     "title": "Томминокеры",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1985",
-     "description": "",
-     "isbn": "9785170835966",
-     "coverURL": "https://covers.openlibrary.org/b/id/14654731-L.jpg",
-     "totalPages": 725
-    },
-    {
-     "id": "/books/OL60712801M",
-     "title": "Темная сторона дороги",
-     "authors": [
-      "Мария Артемьева"
-     ],
-     "publishedDate": "2014",
-     "description": "",
-     "isbn": "9785170874804",
-     "coverURL": "https://covers.openlibrary.org/b/isbn/9785170874804-L.jpg?default=false",
-     "totalPages": 379
-    },
-    {
-     "id": "/books/OL31963537M",
-     "title": "Час ведьмовства",
-     "authors": [
-      "Ан Райс"
-     ],
-     "publishedDate": "1990",
-     "description": "",
-     "isbn": "9785699311453",
-     "coverURL": "https://covers.openlibrary.org/b/id/10703213-L.jpg",
-     "totalPages": 965
-    },
-    {
-     "id": "/books/OL26273533M",
-     "title": "Паутина грез",
-     "authors": [
-      "V.C. Andrews"
-     ],
-     "publishedDate": "1920",
-     "description": "",
-     "isbn": "9785702009865",
-     "coverURL": "https://covers.openlibrary.org/b/id/10210742-L.jpg",
-     "totalPages": 439
-    },
-    {
-     "id": "/books/OL61375746M",
-     "title": "И останется только пепел",
-     "authors": [
-      "Rebecca Schaeffer"
-     ],
-     "publishedDate": "2019",
-     "description": "",
-     "isbn": "9785171379254",
-     "coverURL": "https://covers.openlibrary.org/b/id/15176568-L.jpg",
-     "totalPages": 448
-    },
-    {
-     "id": "/books/OL22997387M",
-     "title": "Дом у кладбища",
-     "authors": [
-      "Sheridan Le Fanu"
-     ],
-     "publishedDate": "1863",
-     "description": "",
-     "isbn": "9785862184303",
-     "coverURL": "https://covers.openlibrary.org/b/id/3950063-L.jpg",
-     "totalPages": 528
+     "isbn": "9785699408948",
+     "coverURL": "https://covers.openlibrary.org/b/id/12718580-L.jpg",
+     "totalPages": 288
     },
     {
      "id": "/books/OL32162386M",
@@ -2503,124 +2177,251 @@
      "totalPages": 176
     },
     {
-     "id": "/books/OL26364232M",
-     "title": "Темная любовь",
+     "id": "/books/OL27118185M",
+     "title": "Девушка с татуировкой дракона",
      "authors": [
-      "Nancy A. Collins",
-      "Edward E. Kramer",
-      "Martin H. Greenberg",
-      "Stephen King",
-      "Michael O'Donoghue",
-      "Kathe Koja",
-      "Basil Cooper",
-      "John Lutz",
-      "David J. Schow",
-      "Robert Weinberg",
-      "Ramsey Campbell",
-      "Stuart M. Kaminsky",
-      "Wendy Webb",
-      "Richard Laymon",
-      "Bob Burden",
-      "George Chesbro",
-      "John Peyton Cooke",
-      "Kathryn Ptacek",
-      "John Shirley",
-      "Michael Blumlein",
-      "Edward Gorman",
-      "Lucy Taylor",
-      "Karl Edward Wagner",
-      "Douglas E. Winter"
+      "Stieg Larsson"
      ],
-     "publishedDate": "1995",
+     "publishedDate": "2005",
      "description": "",
-     "isbn": "9785237047653",
-     "coverURL": "https://covers.openlibrary.org/b/id/14657488-L.jpg",
-     "totalPages": 414
+     "isbn": "9785699383719",
+     "coverURL": "https://covers.openlibrary.org/b/id/9274756-L.jpg",
+     "totalPages": 576
     },
     {
-     "id": "/books/OL34009968M",
-     "title": "Кладбище домашних животных",
+     "id": "/books/OL26421364M",
+     "title": "Шут",
+     "authors": [
+      "James Patterson",
+      "Andrew Gross"
+     ],
+     "publishedDate": "2003",
+     "description": "",
+     "isbn": "9785170377435",
+     "coverURL": "https://covers.openlibrary.org/b/id/13156002-L.jpg",
+     "totalPages": 471
+    },
+    {
+     "id": "/books/OL64284877M",
+     "title": "Козёл отпущения",
+     "authors": [
+      "Д. Дюморье"
+     ],
+     "publishedDate": "1900",
+     "description": "",
+     "isbn": "9785852010636",
+     "coverURL": "https://covers.openlibrary.org/b/id/15777215-L.jpg",
+     "totalPages": 348
+    },
+    {
+     "id": "/books/OL45991366M",
+     "title": "Джек Ричер, или Личный интерес",
+     "authors": [
+      "Lee Child"
+     ],
+     "publishedDate": "2014",
+     "description": "",
+     "isbn": "9785699906048",
+     "coverURL": "https://covers.openlibrary.org/b/id/14425113-L.jpg",
+     "totalPages": 432
+    },
+    {
+     "id": "/books/OL59580157M",
+     "title": "Игра в классики",
+     "authors": [
+      "Julio Cortázar"
+     ],
+     "publishedDate": "1963",
+     "description": "",
+     "isbn": "9785170916122",
+     "coverURL": "https://covers.openlibrary.org/b/id/15103847-L.jpg",
+     "totalPages": 633
+    },
+    {
+     "id": "/books/OL12543685M",
+     "title": "Зеленая миля",
      "authors": [
       "Стивен Кинг"
      ],
-     "publishedDate": "1983",
+     "publishedDate": "1996",
      "description": "",
-     "isbn": "9785170770861",
-     "coverURL": "https://covers.openlibrary.org/b/id/12019545-L.jpg",
-     "totalPages": 423
+     "isbn": "9785237011579",
+     "coverURL": "https://covers.openlibrary.org/b/id/14651978-L.jpg",
+     "totalPages": 465
     },
     {
-     "id": "/books/OL23095870M",
-     "title": "Очарованный кровью",
+     "id": "/books/OL26931108M",
+     "title": "Последняя миля",
      "authors": [
-      "Dean Koontz"
-     ],
-     "publishedDate": "1985",
-     "description": "",
-     "isbn": "9785699160587",
-     "coverURL": "https://covers.openlibrary.org/b/id/12879769-L.jpg",
-     "totalPages": 384
-    },
-    {
-     "id": "/books/OL44570103M",
-     "title": "Бессонница",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1994",
-     "description": "",
-     "isbn": "9785170178285",
-     "coverURL": "https://covers.openlibrary.org/b/id/13109300-L.jpg",
-     "totalPages": 719
-    },
-    {
-     "id": "/books/OL46543517M",
-     "title": "Мертвые",
-     "authors": [
-      "Кристиан Крахт"
+      "David Baldacci"
      ],
      "publishedDate": "2016",
      "description": "",
-     "isbn": "9785911034412",
-     "coverURL": "https://covers.openlibrary.org/b/id/13301609-L.jpg",
-     "totalPages": 204
+     "isbn": "9785699942558",
+     "coverURL": "https://covers.openlibrary.org/b/id/12659739-L.jpg",
+     "totalPages": 470
     },
     {
-     "id": "/books/OL39811806M",
-     "title": "ОНО",
+     "id": "/books/OL35617041M",
+     "title": "Детектив",
+     "authors": [
+      "Артур Хейли"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785170285945",
+     "coverURL": "https://covers.openlibrary.org/b/id/12324265-L.jpg",
+     "totalPages": 571
+    },
+    {
+     "id": "/books/OL26369169M",
+     "title": "Худеющий",
      "authors": [
       "Стивен Кинг"
      ],
-     "publishedDate": "1986",
+     "publishedDate": "1984",
      "description": "",
-     "isbn": "9789669931757",
-     "coverURL": "https://covers.openlibrary.org/b/id/8569284-L.jpg",
-     "totalPages": 1168
+     "isbn": "9785237012200",
+     "coverURL": "https://covers.openlibrary.org/b/id/14651977-L.jpg",
+     "totalPages": 318
     },
     {
-     "id": "/books/OL39804470M",
-     "title": "Темная половина",
+     "id": "/books/OL45990539M",
+     "title": "Джек Ричер, или Ловушка",
      "authors": [
-      "Стивен Кинг"
+      "Lee Child"
      ],
-     "publishedDate": "1989",
+     "publishedDate": "1999",
      "description": "",
-     "isbn": "9785170855308",
-     "coverURL": "https://covers.openlibrary.org/b/id/12920281-L.jpg",
+     "isbn": "9785699656417",
+     "coverURL": "https://covers.openlibrary.org/b/id/14425112-L.jpg",
+     "totalPages": 422
+    },
+    {
+     "id": "/books/OL27144464M",
+     "title": "Смертельно влюбленный",
+     "authors": [
+      "Sandra Brown"
+     ],
+     "publishedDate": "2011",
+     "description": "",
+     "isbn": "9785699605231",
+     "coverURL": "https://covers.openlibrary.org/b/id/13144649-L.jpg",
      "totalPages": 474
     },
     {
-     "id": "/books/OL12540892M",
-     "title": "Черный дом",
+     "id": "/books/OL22946106M",
+     "title": "Берлинские похороны",
      "authors": [
-      "Stephen King",
-      "Peter Straub"
+      "Лен Дейтон"
      ],
-     "publishedDate": "2001",
+     "publishedDate": "1743",
      "description": "",
-     "isbn": "9785170251575",
-     "coverURL": "https://covers.openlibrary.org/b/id/14652973-L.jpg",
-     "totalPages": 672
+     "isbn": "9785700101196",
+     "coverURL": "https://covers.openlibrary.org/b/id/15203468-L.jpg",
+     "totalPages": 312
+    },
+    {
+     "id": "/books/OL43100509M",
+     "title": "Джек Ричер, или В розыске",
+     "authors": [
+      "Lee Child"
+     ],
+     "publishedDate": "2012",
+     "description": "",
+     "isbn": "9785699827046",
+     "coverURL": "https://covers.openlibrary.org/b/id/14425233-L.jpg",
+     "totalPages": 445
+    },
+    {
+     "id": "/books/OL26400802M",
+     "title": "Грязные игры",
+     "authors": [
+      "Sandra Brown"
+     ],
+     "publishedDate": "1964",
+     "description": "",
+     "isbn": "9785699370979",
+     "coverURL": "https://covers.openlibrary.org/b/id/9699003-L.jpg",
+     "totalPages": 507
+    },
+    {
+     "id": "/books/OL26951725M",
+     "title": "Победитель",
+     "authors": [
+      "David Baldacci"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785040890866",
+     "coverURL": "https://covers.openlibrary.org/b/id/12817004-L.jpg",
+     "totalPages": 541
+    },
+    {
+     "id": "/books/OL61751934M",
+     "title": "Дело о наезде",
+     "authors": [
+      "Джеймс Хедли Чейз"
+     ],
+     "publishedDate": "1958",
+     "description": "",
+     "isbn": "9785040008759",
+     "coverURL": "https://covers.openlibrary.org/b/id/15217330-L.jpg",
+     "totalPages": 260
+    },
+    {
+     "id": "/books/OL25541298M",
+     "title": "Джеймс Бонд - агент 007",
+     "authors": [
+      "Ян Флеминг"
+     ],
+     "publishedDate": "1958",
+     "description": "",
+     "isbn": "9785250017909",
+     "coverURL": "https://covers.openlibrary.org/b/id/15110811-L.jpg",
+     "totalPages": 291
+    }
+   ]
+  },
+  "horror": {
+   "title": "Ужасы",
+   "source": "openlibrary",
+   "books": [
+    {
+     "id": "/books/OL38565762M",
+     "title": "Стрелок",
+     "authors": [
+      "Стивен Кинг"
+     ],
+     "publishedDate": "1976",
+     "description": "",
+     "isbn": "9785170770519",
+     "coverURL": "https://covers.openlibrary.org/b/id/12802998-L.jpg",
+     "totalPages": 255
+    },
+    {
+     "id": "/books/OL12539210M",
+     "title": "Мешок с костями",
+     "authors": [
+      "Стивен Кинг"
+     ],
+     "publishedDate": "1998",
+     "description": "",
+     "isbn": "9785170177301",
+     "coverURL": "https://covers.openlibrary.org/b/id/13035742-L.jpg",
+     "totalPages": 608
+    },
+    {
+     "id": "/books/OL12584781M",
+     "title": "Сошествие тьмы",
+     "authors": [
+      "Dean Koontz"
+     ],
+     "publishedDate": "1984",
+     "description": "",
+     "isbn": "9785699157457",
+     "coverURL": "https://covers.openlibrary.org/b/id/13003769-L.jpg",
+     "totalPages": 351
     },
     {
      "id": "/books/OL12584660M",
@@ -2635,29 +2436,126 @@
      "totalPages": 315
     },
     {
-     "id": "/books/OL12541735M",
-     "title": "Талисман",
+     "id": "/books/OL26784125M",
+     "title": "После заката",
      "authors": [
-      "Stephen King",
-      "Peter Straub"
+      "Стивен Кинг"
      ],
-     "publishedDate": "1925",
+     "publishedDate": "2008",
      "description": "",
-     "isbn": "9785170290642",
-     "coverURL": "https://covers.openlibrary.org/b/id/14651566-L.jpg",
-     "totalPages": 769
+     "isbn": "9785170711352",
+     "coverURL": "https://covers.openlibrary.org/b/id/13097616-L.jpg",
+     "totalPages": 448
     },
     {
-     "id": "/books/OL37035450M",
-     "title": "Янтарный телескоп",
+     "id": "/books/OL12542225M",
+     "title": "Дорожные работы",
      "authors": [
-      "Philip Pullman"
+      "Стивен Кинг"
      ],
-     "publishedDate": "1999",
+     "publishedDate": "1981",
      "description": "",
-     "isbn": "9785353017264",
-     "coverURL": "https://covers.openlibrary.org/b/id/12614573-L.jpg",
-     "totalPages": 536
+     "isbn": "9785170065516",
+     "coverURL": "https://covers.openlibrary.org/b/id/14651941-L.jpg",
+     "totalPages": 362
+    },
+    {
+     "id": "/books/OL31963537M",
+     "title": "Час ведьмовства",
+     "authors": [
+      "Ан Райс"
+     ],
+     "publishedDate": "1990",
+     "description": "",
+     "isbn": "9785699311453",
+     "coverURL": "https://covers.openlibrary.org/b/id/10703213-L.jpg",
+     "totalPages": 965
+    },
+    {
+     "id": "/books/OL58497090M",
+     "title": "Кентуки",
+     "authors": [
+      "Samanta Schweblin"
+     ],
+     "publishedDate": "2014",
+     "description": "",
+     "isbn": "9785171129323",
+     "coverURL": "https://covers.openlibrary.org/b/id/14860971-L.jpg",
+     "totalPages": 256
+    },
+    {
+     "id": "/books/OL23095870M",
+     "title": "Очарованный кровью",
+     "authors": [
+      "Dean Koontz"
+     ],
+     "publishedDate": "1985",
+     "description": "",
+     "isbn": "9785699160587",
+     "coverURL": "https://covers.openlibrary.org/b/id/12879769-L.jpg",
+     "totalPages": 384
+    },
+    {
+     "id": "/books/OL39827101M",
+     "title": "Кошки-мышки",
+     "authors": [
+      "James Patterson"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785170405688",
+     "coverURL": "https://covers.openlibrary.org/b/id/12952974-L.jpg",
+     "totalPages": 451
+    },
+    {
+     "id": "/books/OL37794363M",
+     "title": "Мистер Мерседес",
+     "authors": [
+      "Stephen King",
+      "Stephen king",
+      "Ingah Mikhaʼeli"
+     ],
+     "publishedDate": "2013",
+     "description": "",
+     "isbn": "9785170853120",
+     "coverURL": "https://covers.openlibrary.org/b/id/14654052-L.jpg",
+     "totalPages": 484
+    },
+    {
+     "id": "/books/OL50496187M",
+     "title": "Костотряс",
+     "authors": [
+      "Cherie Priest"
+     ],
+     "publishedDate": "2009",
+     "description": "",
+     "isbn": "9785918780299",
+     "coverURL": "https://covers.openlibrary.org/b/id/14556640-L.jpg",
+     "totalPages": 416
+    },
+    {
+     "id": "/books/OL26273533M",
+     "title": "Паутина грез",
+     "authors": [
+      "V.C. Andrews"
+     ],
+     "publishedDate": "1920",
+     "description": "",
+     "isbn": "9785702009865",
+     "coverURL": "https://covers.openlibrary.org/b/id/10210742-L.jpg",
+     "totalPages": 439
+    },
+    {
+     "id": "/books/OL32602771M",
+     "title": "Томминокеры",
+     "authors": [
+      "Стивен Кинг"
+     ],
+     "publishedDate": "1985",
+     "description": "",
+     "isbn": "9785170835966",
+     "coverURL": "https://covers.openlibrary.org/b/id/14654731-L.jpg",
+     "totalPages": 725
     },
     {
      "id": "/books/OL26405752M",
@@ -2672,6 +2570,66 @@
      "totalPages": 608
     },
     {
+     "id": "/books/OL12540983M",
+     "title": "Долгая прогулка",
+     "authors": [
+      "Стивен Кинг"
+     ],
+     "publishedDate": "1979",
+     "description": "",
+     "isbn": "9785170255481",
+     "coverURL": "https://covers.openlibrary.org/b/id/14653609-L.jpg",
+     "totalPages": 352
+    },
+    {
+     "id": "/books/OL61124337M",
+     "title": "Пищеблок",
+     "authors": [
+      "Алексей Викторович Иванов"
+     ],
+     "publishedDate": "2021",
+     "description": "",
+     "isbn": "9785171126957",
+     "coverURL": "https://covers.openlibrary.org/b/id/15162067-L.jpg",
+     "totalPages": 416
+    },
+    {
+     "id": "/books/OL61375746M",
+     "title": "И останется только пепел",
+     "authors": [
+      "Rebecca Schaeffer"
+     ],
+     "publishedDate": "2019",
+     "description": "",
+     "isbn": "9785171379254",
+     "coverURL": "https://covers.openlibrary.org/b/id/15176568-L.jpg",
+     "totalPages": 448
+    },
+    {
+     "id": "/books/OL12540541M",
+     "title": "Волки Кальи",
+     "authors": [
+      "Стивен Кинг"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785170236459",
+     "coverURL": "https://covers.openlibrary.org/b/id/14656136-L.jpg",
+     "totalPages": 714
+    },
+    {
+     "id": "/books/OL26368854M",
+     "title": "Долорес Клейборн",
+     "authors": [
+      "Стивен Кинг"
+     ],
+     "publishedDate": "1992",
+     "description": "",
+     "isbn": "9785237013757",
+     "coverURL": "https://covers.openlibrary.org/b/id/14651976-L.jpg",
+     "totalPages": 307
+    },
+    {
      "id": "/books/OL12537201M",
      "title": "Ловец снов",
      "authors": [
@@ -2684,154 +2642,28 @@
      "totalPages": 736
     },
     {
-     "id": "/books/OL23009002M",
-     "title": "Четыре сезона",
+     "id": "/books/OL39817341M",
+     "title": "Тайна Полины",
+     "authors": [
+      "Блазон Н."
+     ],
+     "publishedDate": "2010",
+     "description": "",
+     "isbn": "9785389155671",
+     "coverURL": "https://covers.openlibrary.org/b/id/12940501-L.jpg",
+     "totalPages": 127
+    },
+    {
+     "id": "/books/OL39804470M",
+     "title": "Темная половина",
      "authors": [
       "Стивен Кинг"
      ],
-     "publishedDate": "1982",
+     "publishedDate": "1989",
      "description": "",
-     "isbn": "9785237007121",
-     "coverURL": "https://covers.openlibrary.org/b/id/14654448-L.jpg",
-     "totalPages": 529
-    },
-    {
-     "id": "/books/OL26401582M",
-     "title": "К западу от октября",
-     "authors": [
-      "Рэй Брэдбери"
-     ],
-     "publishedDate": "1988",
-     "description": "",
-     "isbn": "9785699108282",
-     "coverURL": "https://covers.openlibrary.org/b/id/9346259-L.jpg",
-     "totalPages": 288
-    },
-    {
-     "id": "/books/OL32046827M",
-     "title": "Мёртвая зона",
-     "authors": [
-      "Стивен Кинг"
-     ],
-     "publishedDate": "1979",
-     "description": "",
-     "isbn": "9785770708417",
-     "coverURL": "https://covers.openlibrary.org/b/id/14652746-L.jpg",
-     "totalPages": 426
-    },
-    {
-     "id": "/books/OL26395506M",
-     "title": "Свет в ночи",
-     "authors": [
-      "V.C. Andrews"
-     ],
-     "publishedDate": "1994",
-     "description": "",
-     "isbn": "9785702009605",
-     "coverURL": "https://covers.openlibrary.org/b/id/10209298-L.jpg",
-     "totalPages": 380
-    }
-   ]
-  },
-  "historical": {
-   "title": "Исторические",
-   "source": "openlibrary",
-   "books": [
-    {
-     "id": "/books/OL27132353M",
-     "title": "Праздник козла",
-     "authors": [
-      "Mario Vargas Llosa"
-     ],
-     "publishedDate": "2000",
-     "description": "",
-     "isbn": "9785389020078",
-     "coverURL": "https://covers.openlibrary.org/b/id/12563127-L.jpg",
-     "totalPages": 506
-    },
-    {
-     "id": "/books/OL37814101M",
-     "title": "Американская трагедия",
-     "authors": [
-      "Теодор Драйзер"
-     ],
-     "publishedDate": "1900",
-     "description": "",
-     "isbn": "9785699890989",
-     "coverURL": "https://covers.openlibrary.org/b/id/12717903-L.jpg",
-     "totalPages": 784
-    },
-    {
-     "id": "/works/OL43370W",
-     "title": "Отцы и дети",
-     "authors": [
-      "Иван Сергеевич Тургенев"
-     ],
-     "publishedDate": "1867",
-     "description": "",
-     "isbn": "9780451529695",
-     "coverURL": "https://covers.openlibrary.org/b/id/8236420-L.jpg",
-     "totalPages": 247
-    },
-    {
-     "id": "/books/OL60405429M",
-     "title": "Бегущий за ветром",
-     "authors": [
-      "Халед Хоссейни"
-     ],
-     "publishedDate": "2003",
-     "description": "",
-     "isbn": "9785864716250",
-     "coverURL": "https://covers.openlibrary.org/b/id/15162778-L.jpg",
-     "totalPages": 371
-    },
-    {
-     "id": "/books/OL39822938M",
-     "title": "Фанни Хилл",
-     "authors": [
-      "John Cleland"
-     ],
-     "publishedDate": "1749",
-     "description": "",
-     "isbn": "9785699609901",
-     "coverURL": "https://covers.openlibrary.org/b/id/12947634-L.jpg",
-     "totalPages": 221
-    },
-    {
-     "id": "/works/OL1139063W",
-     "title": "Обломов",
-     "authors": [
-      "Ива́н Алекса́ндрович Гончаро́в"
-     ],
-     "publishedDate": "1913",
-     "description": "",
-     "isbn": "9781425051181",
-     "coverURL": "https://covers.openlibrary.org/b/id/5755397-L.jpg",
-     "totalPages": 517
-    },
-    {
-     "id": "/books/OL30680274M",
-     "title": "На западном фронте без перемен",
-     "authors": [
-      "Эрих Мария Ремарк"
-     ],
-     "publishedDate": "1928",
-     "description": "",
-     "isbn": "9785170889402",
-     "coverURL": "https://covers.openlibrary.org/b/id/10484868-L.jpg",
-     "totalPages": 248
-    },
-    {
-     "id": "/works/OL258329W",
-     "title": "Один день Ивана Денисовича",
-     "authors": [
-      "Александр Солженицын"
-     ],
-     "publishedDate": "1960",
-     "description": "",
-     "isbn": "9780812416367",
-     "coverURL": "https://covers.openlibrary.org/b/id/12725572-L.jpg",
-     "totalPages": 163
+     "isbn": "9785170855308",
+     "coverURL": "https://covers.openlibrary.org/b/id/12920281-L.jpg",
+     "totalPages": 474
     },
     {
      "id": "/books/OL48581896M",
@@ -2844,162 +2676,24 @@
      "isbn": "9785280012752",
      "coverURL": "https://covers.openlibrary.org/b/id/14364439-L.jpg",
      "totalPages": 114
-    },
+    }
+   ]
+  },
+  "historical": {
+   "title": "Исторические",
+   "source": "openlibrary",
+   "books": [
     {
-     "id": "/books/OL42893467M",
-     "title": "Мастер и Маргарита",
+     "id": "/books/OL51239625M",
+     "title": "Птица Солнца",
      "authors": [
-      "Михаил Булгаков"
+      "Уилбур Смит"
      ],
-     "publishedDate": "1966",
+     "publishedDate": "1972",
      "description": "",
-     "isbn": "9785998500695",
-     "coverURL": "https://covers.openlibrary.org/b/id/14494863-L.jpg",
-     "totalPages": 439
-    },
-    {
-     "id": "/books/OL22967190M",
-     "title": "Степной волк",
-     "authors": [
-      "Hermann Hesse"
-     ],
-     "publishedDate": "1927",
-     "description": "",
-     "isbn": "9789660305960",
-     "coverURL": "https://covers.openlibrary.org/b/id/14575641-L.jpg",
-     "totalPages": 224
-    },
-    {
-     "id": "/books/OL26296130M",
-     "title": "Тетушка Хулия и писака",
-     "authors": [
-      "Mario Vargas Llosa"
-     ],
-     "publishedDate": "1977",
-     "description": "",
-     "isbn": "9785267000086",
-     "coverURL": "https://covers.openlibrary.org/b/id/12529367-L.jpg",
-     "totalPages": 412
-    },
-    {
-     "id": "/books/OL53638929M",
-     "title": "Повесть о двух городах",
-     "authors": [
-      "Ч. Диккенс"
-     ],
-     "publishedDate": "1832",
-     "description": "",
-     "isbn": "9785389011335",
-     "coverURL": "https://covers.openlibrary.org/b/id/13301713-L.jpg",
-     "totalPages": 388
-    },
-    {
-     "id": "/books/OL32797591M",
-     "title": "Приключения Кавалера и Клея",
-     "authors": [
-      "Michael Chabon"
-     ],
-     "publishedDate": "1957",
-     "description": "",
-     "isbn": "9785367000610",
-     "coverURL": "https://covers.openlibrary.org/b/id/11430018-L.jpg",
-     "totalPages": 639
-    },
-    {
-     "id": "/books/OL47259673M",
-     "title": "Приключения Робинзона Крузо",
-     "authors": [
-      "Д. Дефо"
-     ],
-     "publishedDate": "1686",
-     "description": "",
-     "isbn": "9789663120454",
-     "coverURL": "https://covers.openlibrary.org/b/id/13709108-L.jpg",
-     "totalPages": 274
-    },
-    {
-     "id": "/books/OL39794172M",
-     "title": "Утраченный символ",
-     "authors": [
-      "Дэн Браун"
-     ],
-     "publishedDate": "2009",
-     "description": "",
-     "isbn": "9785170251957",
-     "coverURL": "https://covers.openlibrary.org/b/id/12904246-L.jpg",
-     "totalPages": 604
-    },
-    {
-     "id": "/books/OL50983593M",
-     "title": "Сидхартха",
-     "authors": [
-      "Hermann Hesse"
-     ],
-     "publishedDate": "1922",
-     "description": "",
-     "isbn": "9785413012178",
-     "coverURL": "https://covers.openlibrary.org/b/id/14575459-L.jpg",
-     "totalPages": 139
-    },
-    {
-     "id": "/books/OL52112632M",
-     "title": "О Пионеры!",
-     "authors": [
-      "Willa Cather"
-     ],
-     "publishedDate": "1913",
-     "description": "",
-     "isbn": "9781715647148",
-     "coverURL": "https://covers.openlibrary.org/b/id/8242999-L.jpg",
-     "totalPages": 144
-    },
-    {
-     "id": "/books/OL36619237M",
-     "title": "Она же грейс",
-     "authors": [
-      "Margaret Atwood"
-     ],
-     "publishedDate": "1996",
-     "description": "",
-     "isbn": "9785699945993",
-     "coverURL": "https://covers.openlibrary.org/b/id/12511405-L.jpg",
-     "totalPages": 552
-    },
-    {
-     "id": "/books/OL48581955M",
-     "title": "Машина времени. Война миров. Рассказы",
-     "authors": [
-      "H. G. Wells"
-     ],
-     "publishedDate": "1895",
-     "description": "",
-     "isbn": "9781985261761",
-     "coverURL": "https://covers.openlibrary.org/b/id/14364508-L.jpg",
-     "totalPages": 120
-    },
-    {
-     "id": "/books/OL23021178M",
-     "title": "Искупление",
-     "authors": [
-      "Ian McEwan"
-     ],
-     "publishedDate": "2001",
-     "description": "",
-     "isbn": "9785170092062",
-     "coverURL": "https://covers.openlibrary.org/b/id/8381084-L.jpg",
-     "totalPages": 392
-    },
-    {
-     "id": "/works/OL166925W",
-     "title": "Идиот",
-     "authors": [
-      "Фёдор Достоевский"
-     ],
-     "publishedDate": "1874",
-     "description": "",
-     "isbn": "9781615341825",
-     "coverURL": "https://covers.openlibrary.org/b/id/11226648-L.jpg",
-     "totalPages": 620
+     "isbn": "9785170626472",
+     "coverURL": "https://covers.openlibrary.org/b/id/14595599-L.jpg",
+     "totalPages": 510
     },
     {
      "id": "/books/OL26337936M",
@@ -3014,6 +2708,114 @@
      "totalPages": 235
     },
     {
+     "id": "/books/OL35722568M",
+     "title": "Воспоминания Адриана",
+     "authors": [
+      "Marguerite Yourcenar"
+     ],
+     "publishedDate": "1951",
+     "description": "",
+     "isbn": "505002483",
+     "coverURL": "https://covers.openlibrary.org/b/id/12458888-L.jpg",
+     "totalPages": 321
+    },
+    {
+     "id": "/books/OL32775949M",
+     "title": "Американская пастораль",
+     "authors": [
+      "Рот, Ф"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785837004544",
+     "coverURL": "https://covers.openlibrary.org/b/id/11408148-L.jpg",
+     "totalPages": 432
+    },
+    {
+     "id": "/books/OL48583983M",
+     "title": "Декамерон",
+     "authors": [
+      "Д. Боккаччо"
+     ],
+     "publishedDate": "1516",
+     "description": "",
+     "isbn": "9785280006423",
+     "coverURL": "https://covers.openlibrary.org/b/id/14365230-L.jpg",
+     "totalPages": 574
+    },
+    {
+     "id": "/books/OL22967190M",
+     "title": "Степной волк",
+     "authors": [
+      "Hermann Hesse"
+     ],
+     "publishedDate": "1927",
+     "description": "",
+     "isbn": "9789660305960",
+     "coverURL": "https://covers.openlibrary.org/b/id/14575641-L.jpg",
+     "totalPages": 224
+    },
+    {
+     "id": "/books/OL23021178M",
+     "title": "Искупление",
+     "authors": [
+      "Ian McEwan"
+     ],
+     "publishedDate": "2001",
+     "description": "",
+     "isbn": "9785170092062",
+     "coverURL": "https://covers.openlibrary.org/b/id/8381084-L.jpg",
+     "totalPages": 392
+    },
+    {
+     "id": "/books/OL48583952M",
+     "title": "Милый Друг",
+     "authors": [
+      "Ги де Мопассан"
+     ],
+     "publishedDate": "1893",
+     "description": "",
+     "isbn": "9780318634357",
+     "coverURL": "https://covers.openlibrary.org/b/id/14365200-L.jpg",
+     "totalPages": 412
+    },
+    {
+     "id": "/books/OL34902791M",
+     "title": "Кандид",
+     "authors": [
+      "Вольтер"
+     ],
+     "publishedDate": "1746",
+     "description": "",
+     "isbn": "9781635376036",
+     "coverURL": "https://covers.openlibrary.org/b/id/12736044-L.jpg",
+     "totalPages": 152
+    },
+    {
+     "id": "/works/OL166925W",
+     "title": "Идиот",
+     "authors": [
+      "Фёдор Достоевский"
+     ],
+     "publishedDate": "1874",
+     "description": "",
+     "isbn": "9781615341825",
+     "coverURL": "https://covers.openlibrary.org/b/id/11226648-L.jpg",
+     "totalPages": 620
+    },
+    {
+     "id": "/books/OL48581955M",
+     "title": "Машина времени. Война миров. Рассказы",
+     "authors": [
+      "H. G. Wells"
+     ],
+     "publishedDate": "1895",
+     "description": "",
+     "isbn": "9781985261761",
+     "coverURL": "https://covers.openlibrary.org/b/id/14364508-L.jpg",
+     "totalPages": 120
+    },
+    {
      "id": "/books/OL23058167M",
      "title": "Дракула",
      "authors": [
@@ -3024,108 +2826,66 @@
      "isbn": "9785267002509",
      "coverURL": "https://covers.openlibrary.org/b/id/13376165-L.jpg",
      "totalPages": 384
-    }
-   ]
-  },
-  "youngAdult": {
-   "title": "Young Adult",
-   "source": "openlibrary",
-   "books": [
-    {
-     "id": "/books/OL24609733M",
-     "title": "Имя ветра",
-     "authors": [
-      "Patrick Rothfuss"
-     ],
-     "publishedDate": "2007",
-     "description": "",
-     "isbn": "9785699399376",
-     "coverURL": "https://covers.openlibrary.org/b/id/6692522-L.jpg",
-     "totalPages": 744
     },
     {
-     "id": "/books/OL45170658M",
-     "title": "Большие надежды",
+     "id": "/books/OL52112632M",
+     "title": "О Пионеры!",
      "authors": [
-      "Ч. Диккенс"
+      "Willa Cather"
      ],
-     "publishedDate": "1861",
+     "publishedDate": "1913",
      "description": "",
-     "isbn": "9785170695010",
-     "coverURL": "https://covers.openlibrary.org/b/id/13353431-L.jpg",
-     "totalPages": 482
+     "isbn": "9781715647148",
+     "coverURL": "https://covers.openlibrary.org/b/id/8242999-L.jpg",
+     "totalPages": 144
     },
     {
-     "id": "/books/OL35345672M",
-     "title": "Только ты можешь спасти человечество",
+     "id": "/books/OL39822938M",
+     "title": "Фанни Хилл",
      "authors": [
-      "Terry Pratchett"
+      "John Cleland"
      ],
-     "publishedDate": "1992",
+     "publishedDate": "1749",
      "description": "",
-     "isbn": "9785699073863",
-     "coverURL": "https://covers.openlibrary.org/b/id/12175420-L.jpg",
+     "isbn": "9785699609901",
+     "coverURL": "https://covers.openlibrary.org/b/id/12947634-L.jpg",
      "totalPages": 221
     },
     {
-     "id": "/books/OL26421032M",
-     "title": "Чудесный нож роман",
+     "id": "/works/OL258329W",
+     "title": "Один день Ивана Денисовича",
      "authors": [
-      "Philip Pullman"
+      "Александр Солженицын"
      ],
-     "publishedDate": "1997",
+     "publishedDate": "1960",
      "description": "",
-     "isbn": "9785353015260",
-     "coverURL": "https://covers.openlibrary.org/b/id/15173010-L.jpg",
-     "totalPages": 350
+     "isbn": "9780812416367",
+     "coverURL": "https://covers.openlibrary.org/b/id/12725572-L.jpg",
+     "totalPages": 163
     },
     {
-     "id": "/books/OL51153413M",
-     "title": "Парень встретил парня",
+     "id": "/books/OL50550170M",
+     "title": "Флэшмен",
      "authors": [
-      "David Levithan"
+      "Джордж Макдоналд Фрейзер"
      ],
-     "publishedDate": "2003",
+     "publishedDate": "1969",
      "description": "",
-     "isbn": "9785604785997",
-     "coverURL": "https://covers.openlibrary.org/b/id/14587457-L.jpg",
-     "totalPages": 205
+     "isbn": "9780006176800",
+     "coverURL": "https://covers.openlibrary.org/b/id/14568168-L.jpg",
+     "totalPages": 299
     },
     {
-     "id": "/books/OL27323728M",
-     "title": "Звёздные Войны. Асока",
+     "id": "/works/OL260422W",
+     "title": "Собачье сердце",
      "authors": [
-      "E. K. Johnston"
+      "Михаил Булгаков"
      ],
-     "publishedDate": "2016",
+     "publishedDate": "1968",
      "description": "",
-     "isbn": "9785389133228",
-     "coverURL": "https://covers.openlibrary.org/b/id/8790638-L.jpg",
-     "totalPages": 319
-    },
-    {
-     "id": "/books/OL60099355M",
-     "title": "Неправильное воспитание Кэмерон Пост",
-     "authors": [
-      "Emily M. Danforth"
-     ],
-     "publishedDate": "2012",
-     "description": "",
-     "isbn": "9785604611982",
-     "coverURL": "https://covers.openlibrary.org/b/id/15122012-L.jpg",
-     "totalPages": 480
-    },
-    {
-     "id": "/books/OL36691602M",
-     "title": "Мальчик в полосатой пижаме",
-     "authors": [
-      "John Boyne"
-     ],
-     "publishedDate": "2006",
-     "description": "",
-     "isbn": "9785864716632",
-     "coverURL": "https://covers.openlibrary.org/b/id/12575852-L.jpg",
-     "totalPages": 216
+     "isbn": "9781409087939",
+     "coverURL": "https://covers.openlibrary.org/b/id/10481182-L.jpg",
+     "totalPages": 132
     },
     {
      "id": "/books/OL32249448M",
@@ -3140,53 +2900,83 @@
      "totalPages": 189
     },
     {
-     "id": "/books/OL45064803M",
-     "title": "Бессердечная",
+     "id": "/books/OL60405429M",
+     "title": "Бегущий за ветром",
      "authors": [
-      "Марисса Мейер"
+      "Халед Хоссейни"
      ],
-     "publishedDate": "2000",
+     "publishedDate": "2003",
      "description": "",
-     "isbn": "9785171393007",
-     "coverURL": "https://covers.openlibrary.org/b/id/13120910-L.jpg",
-     "totalPages": 510
+     "isbn": "9785864716250",
+     "coverURL": "https://covers.openlibrary.org/b/id/15162778-L.jpg",
+     "totalPages": 371
     },
     {
-     "id": "/books/OL23092310M",
-     "title": "Путушествия Гулливера",
+     "id": "/works/OL1139063W",
+     "title": "Обломов",
      "authors": [
-      "Д. Свифт"
+      "Ива́н Алекса́ндрович Гончаро́в"
      ],
-     "publishedDate": "1726",
+     "publishedDate": "1913",
      "description": "",
-     "isbn": "9785180010346",
-     "coverURL": "https://covers.openlibrary.org/b/id/12728853-L.jpg",
-     "totalPages": 278
+     "isbn": "9781425051181",
+     "coverURL": "https://covers.openlibrary.org/b/id/5755397-L.jpg",
+     "totalPages": 517
     },
     {
-     "id": "/books/OL37079366M",
-     "title": "Голодные игры",
+     "id": "/books/OL22997387M",
+     "title": "Дом у кладбища",
      "authors": [
-      "Сьюзен Коллинз"
+      "Sheridan Le Fanu"
      ],
-     "publishedDate": "2008",
+     "publishedDate": "1863",
      "description": "",
-     "isbn": "9785271415203",
-     "coverURL": "https://covers.openlibrary.org/b/id/12646529-L.jpg",
-     "totalPages": 396
+     "isbn": "9785862184303",
+     "coverURL": "https://covers.openlibrary.org/b/id/3950063-L.jpg",
+     "totalPages": 528
     },
     {
-     "id": "/books/OL45693047M",
-     "title": "Грегор и тайный знак",
+     "id": "/books/OL53638929M",
+     "title": "Повесть о двух городах",
      "authors": [
-      "Сьюзен Коллинз"
+      "Ч. Диккенс"
      ],
-     "publishedDate": "2006",
+     "publishedDate": "1832",
      "description": "",
-     "isbn": "9785170798094",
-     "coverURL": "https://covers.openlibrary.org/b/id/15204062-L.jpg",
-     "totalPages": 320
+     "isbn": "9785389011335",
+     "coverURL": "https://covers.openlibrary.org/b/id/13301713-L.jpg",
+     "totalPages": 388
     },
+    {
+     "id": "/books/OL26296130M",
+     "title": "Тетушка Хулия и писака",
+     "authors": [
+      "Mario Vargas Llosa"
+     ],
+     "publishedDate": "1977",
+     "description": "",
+     "isbn": "9785267000086",
+     "coverURL": "https://covers.openlibrary.org/b/id/12529367-L.jpg",
+     "totalPages": 412
+    },
+    {
+     "id": "/books/OL52765201M",
+     "title": "Луна и шесть пенсов",
+     "authors": [
+      "Сомерсет Моэм"
+     ],
+     "publishedDate": "1919",
+     "description": "",
+     "isbn": "9785171485986",
+     "coverURL": "https://covers.openlibrary.org/b/id/14647804-L.jpg",
+     "totalPages": 238
+    }
+   ]
+  },
+  "youngAdult": {
+   "title": "Young Adult",
+   "source": "openlibrary",
+   "books": [
     {
      "id": "/books/OL51160254M",
      "title": "Дарий Великий не в порядке",
@@ -3200,16 +2990,16 @@
      "totalPages": 320
     },
     {
-     "id": "/books/OL51160256M",
-     "title": "Дарий Великий заслуживает большего",
+     "id": "/books/OL60632305M",
+     "title": "Наверно, я еще маленький",
      "authors": [
-      "Adib Khorram"
+      "Ася Петрова"
      ],
-     "publishedDate": "2019",
+     "publishedDate": "2020",
      "description": "",
-     "isbn": "9785604653296",
-     "coverURL": "https://covers.openlibrary.org/b/id/14588809-L.jpg",
-     "totalPages": 360
+     "isbn": "9785386105211",
+     "coverURL": "https://covers.openlibrary.org/b/isbn/9785386105211-L.jpg?default=false",
+     "totalPages": 106
     },
     {
      "id": "/books/OL30563589M",
@@ -3224,6 +3014,30 @@
      "totalPages": 371
     },
     {
+     "id": "/books/OL26421032M",
+     "title": "Чудесный нож роман",
+     "authors": [
+      "Philip Pullman"
+     ],
+     "publishedDate": "1997",
+     "description": "",
+     "isbn": "9785353015260",
+     "coverURL": "https://covers.openlibrary.org/b/id/15173010-L.jpg",
+     "totalPages": 350
+    },
+    {
+     "id": "/books/OL37015069M",
+     "title": "Джонни и бомба",
+     "authors": [
+      "Terry Pratchett"
+     ],
+     "publishedDate": "1996",
+     "description": "",
+     "isbn": "9785699101214",
+     "coverURL": "https://covers.openlibrary.org/b/id/12594476-L.jpg",
+     "totalPages": 250
+    },
+    {
      "id": "/books/OL26421084M",
      "title": "Сумерки",
      "authors": [
@@ -3236,28 +3050,76 @@
      "totalPages": 498
     },
     {
-     "id": "/books/OL51153314M",
-     "title": "Руководство джентльмена по пороку и добродетели",
+     "id": "/books/OL26647548M",
+     "title": "Новолуние",
      "authors": [
-      "Mackenzi Lee"
+      "Стефани Майер"
      ],
-     "publishedDate": "2017",
+     "publishedDate": "2006",
      "description": "",
-     "isbn": "9785604718155",
-     "coverURL": "https://covers.openlibrary.org/b/id/14587334-L.jpg",
-     "totalPages": 529
+     "isbn": "9785170485659",
+     "coverURL": "https://covers.openlibrary.org/b/id/12643311-L.jpg",
+     "totalPages": 563
     },
     {
-     "id": "/books/OL52564663M",
-     "title": "Финт",
+     "id": "/books/OL45693047M",
+     "title": "Грегор и тайный знак",
      "authors": [
-      "Terry Pratchett"
+      "Сьюзен Коллинз"
      ],
-     "publishedDate": "2012",
+     "publishedDate": "2006",
      "description": "",
-     "isbn": "9785699842148",
-     "coverURL": "https://covers.openlibrary.org/b/id/14646450-L.jpg",
-     "totalPages": 402
+     "isbn": "9785170798094",
+     "coverURL": "https://covers.openlibrary.org/b/id/15204062-L.jpg",
+     "totalPages": 320
+    },
+    {
+     "id": "/books/OL29554500M",
+     "title": "Гарри Поттер и Дары Смерти",
+     "authors": [
+      "Джоан Роулинг"
+     ],
+     "publishedDate": "2007",
+     "description": "",
+     "isbn": "9785389077928",
+     "coverURL": "https://covers.openlibrary.org/b/id/15159984-L.jpg",
+     "totalPages": 704
+    },
+    {
+     "id": "/books/OL37079366M",
+     "title": "Голодные игры",
+     "authors": [
+      "Сьюзен Коллинз"
+     ],
+     "publishedDate": "2008",
+     "description": "",
+     "isbn": "9785271415203",
+     "coverURL": "https://covers.openlibrary.org/b/id/12646529-L.jpg",
+     "totalPages": 396
+    },
+    {
+     "id": "/books/OL26916424M",
+     "title": "Затмение",
+     "authors": [
+      "Стефани Майер"
+     ],
+     "publishedDate": "2006",
+     "description": "",
+     "isbn": "9785170563333",
+     "coverURL": "https://covers.openlibrary.org/b/id/11749200-L.jpg",
+     "totalPages": 629
+    },
+    {
+     "id": "/books/OL51160265M",
+     "title": "Сила нашего притяжения",
+     "authors": [
+      "Phil Stamper"
+     ],
+     "publishedDate": "2019",
+     "description": "",
+     "isbn": "9785001952640",
+     "coverURL": "https://covers.openlibrary.org/b/id/14588820-L.jpg",
+     "totalPages": 352
     },
     {
      "id": "/books/OL62083562M",
@@ -3272,53 +3134,136 @@
      "totalPages": 240
     },
     {
-     "id": "/books/OL51160249M",
-     "title": "Что, если это мы",
-     "authors": [
-      "Becky Albertalli",
-      "Adam Silvera"
-     ],
-     "publishedDate": "2018",
-     "description": "",
-     "isbn": "9785604360668",
-     "coverURL": "https://covers.openlibrary.org/b/id/14588805-L.jpg",
-     "totalPages": 443
-    },
-    {
-     "id": "/books/OL45119801M",
-     "title": "Шестерка воронов",
-     "authors": [
-      "Leigh Bardugo"
-     ],
-     "publishedDate": "2015",
-     "description": "",
-     "isbn": "9785171366162",
-     "coverURL": "https://covers.openlibrary.org/b/id/13122069-L.jpg",
-     "totalPages": 512
-    },
-    {
-     "id": "/books/OL27064170M",
-     "title": "И вспыхнет пламя",
+     "id": "/books/OL27138268M",
+     "title": "Сойка-пересмешница",
      "authors": [
       "Сьюзен Коллинз"
      ],
-     "publishedDate": "2009",
+     "publishedDate": "2010",
      "description": "",
-     "isbn": "9785170671281",
-     "coverURL": "https://covers.openlibrary.org/b/id/15168032-L.jpg",
-     "totalPages": 400
+     "isbn": "9785271424557",
+     "coverURL": "https://covers.openlibrary.org/b/id/15168538-L.jpg",
+     "totalPages": 423
     },
     {
-     "id": "/books/OL45667604M",
-     "title": "Хоббит",
+     "id": "/books/OL52564663M",
+     "title": "Финт",
      "authors": [
-      "J.R.R. Tolkien"
+      "Terry Pratchett"
      ],
-     "publishedDate": "1937",
+     "publishedDate": "2012",
      "description": "",
-     "isbn": "9785878600125",
-     "coverURL": "https://covers.openlibrary.org/b/id/14626140-L.jpg",
-     "totalPages": 310
+     "isbn": "9785699842148",
+     "coverURL": "https://covers.openlibrary.org/b/id/14646450-L.jpg",
+     "totalPages": 402
+    },
+    {
+     "id": "/books/OL27323728M",
+     "title": "Звёздные Войны. Асока",
+     "authors": [
+      "E. K. Johnston"
+     ],
+     "publishedDate": "2016",
+     "description": "",
+     "isbn": "9785389133228",
+     "coverURL": "https://covers.openlibrary.org/b/id/8790638-L.jpg",
+     "totalPages": 319
+    },
+    {
+     "id": "/books/OL40287149M",
+     "title": "Перехожу на прием",
+     "authors": [
+      "Roald Dahl"
+     ],
+     "publishedDate": "1946",
+     "description": "",
+     "isbn": "9785699521098",
+     "coverURL": "https://covers.openlibrary.org/b/id/12999037-L.jpg",
+     "totalPages": 160
+    },
+    {
+     "id": "/books/OL60099355M",
+     "title": "Неправильное воспитание Кэмерон Пост",
+     "authors": [
+      "Emily M. Danforth"
+     ],
+     "publishedDate": "2012",
+     "description": "",
+     "isbn": "9785604611982",
+     "coverURL": "https://covers.openlibrary.org/b/id/15122012-L.jpg",
+     "totalPages": 480
+    },
+    {
+     "id": "/books/OL2270254M",
+     "title": "Двадцать тысячь лье под водой",
+     "authors": [
+      "Жюль Верн"
+     ],
+     "publishedDate": "1870",
+     "description": "",
+     "isbn": "9788495311177",
+     "coverURL": "https://covers.openlibrary.org/b/id/6573517-L.jpg",
+     "totalPages": 324
+    },
+    {
+     "id": "/books/OL27323741M",
+     "title": "Звёздные Войны. Путь повстанца",
+     "authors": [
+      "Beth Revis"
+     ],
+     "publishedDate": "2017",
+     "description": "",
+     "isbn": "9785389139824",
+     "coverURL": "https://covers.openlibrary.org/b/id/8790664-L.jpg",
+     "totalPages": 416
+    },
+    {
+     "id": "/books/OL51153314M",
+     "title": "Руководство джентльмена по пороку и добродетели",
+     "authors": [
+      "Mackenzi Lee"
+     ],
+     "publishedDate": "2017",
+     "description": "",
+     "isbn": "9785604718155",
+     "coverURL": "https://covers.openlibrary.org/b/id/14587334-L.jpg",
+     "totalPages": 529
+    },
+    {
+     "id": "/books/OL35345672M",
+     "title": "Только ты можешь спасти человечество",
+     "authors": [
+      "Terry Pratchett"
+     ],
+     "publishedDate": "1992",
+     "description": "",
+     "isbn": "9785699073863",
+     "coverURL": "https://covers.openlibrary.org/b/id/12175420-L.jpg",
+     "totalPages": 221
+    },
+    {
+     "id": "/books/OL60959064M",
+     "title": "Хорошо быть тихоней",
+     "authors": [
+      "Stephen Chbosky"
+     ],
+     "publishedDate": "1999",
+     "description": "",
+     "isbn": "9785389061606",
+     "coverURL": "https://covers.openlibrary.org/b/id/15152725-L.jpg",
+     "totalPages": 228
+    },
+    {
+     "id": "/books/OL37035450M",
+     "title": "Янтарный телескоп",
+     "authors": [
+      "Philip Pullman"
+     ],
+     "publishedDate": "1999",
+     "description": "",
+     "isbn": "9785353017264",
+     "coverURL": "https://covers.openlibrary.org/b/id/12614573-L.jpg",
+     "totalPages": 536
     }
    ]
   },
@@ -3327,10 +3272,10 @@
    "source": "curated",
    "books": [
     {
-     "id": "novely-curated/f66e80110fddcae7",
-     "title": "Никола Тесла",
+     "id": "novely-curated/1ba4d8a496cab2d4",
+     "title": "Моя жизнь",
      "authors": [
-      "Марк Сейфер"
+      "Марк Шагал"
      ],
      "publishedDate": "",
      "description": "",
@@ -3339,82 +3284,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/b9f3f40e8bac0e4c",
-     "title": "Моя жизнь в искусстве",
+     "id": "novely-curated/3ff0fef86ad5ee8a",
+     "title": "Маска и душа",
      "authors": [
-      "Константин Станиславский"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/1763df683024e58c",
-     "title": "Жизнь господина де Мольера",
-     "authors": [
-      "Михаил Булгаков"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/2f3e5914aef70665",
-     "title": "На берегах Невы",
-     "authors": [
-      "Ирина Одоевцева"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/c620941a0fd15762",
-     "title": "Наследник из Калькутты",
-     "authors": [
-      "Роберт Штильмарк"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/f64e5ff91a1d3041",
-     "title": "Курсив мой",
-     "authors": [
-      "Нина Берберова"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/51153ea34894baa5",
-     "title": "Крутой маршрут",
-     "authors": [
-      "Евгения Гинзбург"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/f4aab0d434ce25b9",
-     "title": "Зелёный свет",
-     "authors": [
-      "Мэттью Макконахи"
+      "Фёдор Шаляпин"
      ],
      "publishedDate": "",
      "description": "",
@@ -3435,6 +3308,78 @@
      "totalPages": 0
     },
     {
+     "id": "novely-curated/b9f3f40e8bac0e4c",
+     "title": "Моя жизнь в искусстве",
+     "authors": [
+      "Константин Станиславский"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/8dfad78ddeb9cfc0",
+     "title": "Окаянные дни",
+     "authors": [
+      "Иван Бунин"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/a406b02fd0d74b64",
+     "title": "Другие берега",
+     "authors": [
+      "Владимир Набоков"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/87a04e0a241593cc",
+     "title": "Моя семья и другие звери",
+     "authors": [
+      "Джеральд Даррелл"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/1c463c99d19a40c7",
+     "title": "Becoming. Моя история",
+     "authors": [
+      "Мишель Обама"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/476c5244d166d301",
+     "title": "Былое и думы",
+     "authors": [
+      "Александр Герцен"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
      "id": "novely-curated/0f8c351fa2b68e40",
      "title": "Екатерина Великая",
      "authors": [
@@ -3447,10 +3392,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/457905923bcd6713",
-     "title": "Моя жизнь",
+     "id": "novely-curated/601c42255e17b380",
+     "title": "Мои университеты",
      "authors": [
-      "Айседора Дункан"
+      "Максим Горький"
      ],
      "publishedDate": "",
      "description": "",
@@ -3459,34 +3404,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/a506d998ed9a5941",
-     "title": "Замок из стекла",
+     "id": "novely-curated/95d79c44914bdb29",
+     "title": "Дневник Анны Франк",
      "authors": [
-      "Джаннетт Уоллс"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/0ef0de0769ab191a",
-     "title": "Моя жизнь, мои достижения",
-     "authors": [
-      "Генри Форд"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/29f9ebc3cd4e8c05",
-     "title": "История моей жизни",
-     "authors": [
-      "Хелен Келлер"
+      "Анна Франк"
      ],
      "publishedDate": "",
      "description": "",
@@ -3519,10 +3440,82 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/311a5a84744a02f9",
-     "title": "Когда дыхание растворяется в воздухе",
+     "id": "novely-curated/f4aab0d434ce25b9",
+     "title": "Зелёный свет",
      "authors": [
-      "Пол Каланити"
+      "Мэттью Макконахи"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/0177fc92165c7120",
+     "title": "Ученица",
+     "authors": [
+      "Тара Вестовер"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/51153ea34894baa5",
+     "title": "Крутой маршрут",
+     "authors": [
+      "Евгения Гинзбург"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/0ad7617a6204272d",
+     "title": "Вчерашний мир",
+     "authors": [
+      "Стефан Цвейг"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/29f9ebc3cd4e8c05",
+     "title": "История моей жизни",
+     "authors": [
+      "Хелен Келлер"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/f64e5ff91a1d3041",
+     "title": "Курсив мой",
+     "authors": [
+      "Нина Берберова"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/f66e80110fddcae7",
+     "title": "Никола Тесла",
+     "authors": [
+      "Марк Сейфер"
      ],
      "publishedDate": "",
      "description": "",
@@ -3543,10 +3536,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/43777f62b75d1d49",
-     "title": "Теряя невинность",
+     "id": "novely-curated/0ef0de0769ab191a",
+     "title": "Моя жизнь, мои достижения",
      "authors": [
-      "Ричард Брэнсон"
+      "Генри Форд"
      ],
      "publishedDate": "",
      "description": "",
@@ -3555,58 +3548,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/476c5244d166d301",
-     "title": "Былое и думы",
+     "id": "novely-curated/2f3e5914aef70665",
+     "title": "На берегах Невы",
      "authors": [
-      "Александр Герцен"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/02b6586bc116978a",
-     "title": "Мария Стюарт",
-     "authors": [
-      "Стефан Цвейг"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/87a04e0a241593cc",
-     "title": "Моя семья и другие звери",
-     "authors": [
-      "Джеральд Даррелл"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/a406b02fd0d74b64",
-     "title": "Другие берега",
-     "authors": [
-      "Владимир Набоков"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/1c463c99d19a40c7",
-     "title": "Becoming. Моя история",
-     "authors": [
-      "Мишель Обама"
+      "Ирина Одоевцева"
      ],
      "publishedDate": "",
      "description": "",
@@ -3621,102 +3566,6 @@
    "source": "curated",
    "books": [
     {
-     "id": "novely-curated/82e33eefc992ab57",
-     "title": "Выгорание",
-     "authors": [
-      "Эмили Нагоски"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/2a30538a3820e9d5",
-     "title": "Атомные привычки",
-     "authors": [
-      "Джеймс Клир"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/83b1f0df5d12dc98",
-     "title": "Сказать жизни «Да!»",
-     "authors": [
-      "Виктор Франкл"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/2fdc24724b9dec56",
-     "title": "Ненасильственное общение",
-     "authors": [
-      "Маршалл Розенберг"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/39a165bafabf7fb6",
-     "title": "Радикальное принятие",
-     "authors": [
-      "Тара Брах"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/85fa279a6058861a",
-     "title": "Мамочка и смысл жизни",
-     "authors": [
-      "Ирвин Ялом"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/22fa294ea199e3eb",
-     "title": "Психология влияния",
-     "authors": [
-      "Роберт Чалдини"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/3de062e880a37ffe",
-     "title": "Толкование сновидений",
-     "authors": [
-      "Зигмунд Фрейд"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
      "id": "novely-curated/b6e67f01373e1cf7",
      "title": "Дар психотерапии",
      "authors": [
@@ -3729,58 +3578,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/f26a015d8927c9e8",
-     "title": "Спотыкаясь о счастье",
+     "id": "novely-curated/96f1a5d9d8bf7002",
+     "title": "Игры, в которые играют люди",
      "authors": [
-      "Дэниел Гилберт"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/5c2e5c9bafcdaa5b",
-     "title": "К себе нежно",
-     "authors": [
-      "Ольга Примаченко"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/a5c4a8f8f44d5dc0",
-     "title": "Обними меня крепче",
-     "authors": [
-      "Сью Джонсон"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/954d6e303e2fde74",
-     "title": "Тонкое искусство пофигизма",
-     "authors": [
-      "Марк Мэнсон"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/8473b53460cbe7b2",
-     "title": "Пять языков любви",
-     "authors": [
-      "Гэри Чепмен"
+      "Эрик Берн"
      ],
      "publishedDate": "",
      "description": "",
@@ -3801,34 +3602,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/4ccd2107bd0f8df9",
-     "title": "Сила воли",
+     "id": "novely-curated/f26a015d8927c9e8",
+     "title": "Спотыкаясь о счастье",
      "authors": [
-      "Келли Макгонигал"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/68bde8675fc75fbe",
-     "title": "Эффект Люцифера",
-     "authors": [
-      "Филип Зимбардо"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/557bc7aabbb154ee",
-     "title": "Думай медленно… решай быстро",
-     "authors": [
-      "Даниэль Канеман"
+      "Дэниел Гилберт"
      ],
      "publishedDate": "",
      "description": "",
@@ -3849,10 +3626,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/ae90ad140fb94160",
-     "title": "Как научиться оптимизму",
+     "id": "novely-curated/3de062e880a37ffe",
+     "title": "Толкование сновидений",
      "authors": [
-      "Мартин Селигман"
+      "Зигмунд Фрейд"
      ],
      "publishedDate": "",
      "description": "",
@@ -3861,8 +3638,68 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/f6ed87ff842223f3",
-     "title": "Шопенгауэр как лекарство",
+     "id": "novely-curated/0228bb9b8450207b",
+     "title": "Искусство любить",
+     "authors": [
+      "Эрих Фромм"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/8473b53460cbe7b2",
+     "title": "Пять языков любви",
+     "authors": [
+      "Гэри Чепмен"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/64187b9d741f4e1e",
+     "title": "Тело помнит всё",
+     "authors": [
+      "Бессел ван дер Колк"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/954d6e303e2fde74",
+     "title": "Тонкое искусство пофигизма",
+     "authors": [
+      "Марк Мэнсон"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/82e33eefc992ab57",
+     "title": "Выгорание",
+     "authors": [
+      "Эмили Нагоски"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/85fa279a6058861a",
+     "title": "Мамочка и смысл жизни",
      "authors": [
       "Ирвин Ялом"
      ],
@@ -3885,10 +3722,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/64187b9d741f4e1e",
-     "title": "Тело помнит всё",
+     "id": "novely-curated/39a165bafabf7fb6",
+     "title": "Радикальное принятие",
      "authors": [
-      "Бессел ван дер Колк"
+      "Тара Брах"
      ],
      "publishedDate": "",
      "description": "",
@@ -3897,10 +3734,118 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/0993248490a26e46",
-     "title": "Человек в поисках себя",
+     "id": "novely-curated/7c4b617d97fb1037",
+     "title": "Эмоциональный интеллект",
      "authors": [
-      "Ролло Мэй"
+      "Дэниел Гоулман"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/2d44f181e60451ee",
+     "title": "Психология масс и анализ человеческого «я»",
+     "authors": [
+      "Зигмунд Фрейд"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/5c2e5c9bafcdaa5b",
+     "title": "К себе нежно",
+     "authors": [
+      "Ольга Примаченко"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/557bc7aabbb154ee",
+     "title": "Думай медленно… решай быстро",
+     "authors": [
+      "Даниэль Канеман"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/87295e33372cb005",
+     "title": "Дары несовершенства",
+     "authors": [
+      "Брене Браун"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/2f0afa67071ee4e7",
+     "title": "Подходим друг другу",
+     "authors": [
+      "Амир Левин"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/83b1f0df5d12dc98",
+     "title": "Сказать жизни «Да!»",
+     "authors": [
+      "Виктор Франкл"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/4f9a50f278270a14",
+     "title": "Хочу и буду",
+     "authors": [
+      "Михаил Лабковский"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/86abb5e3ccbed8c4",
+     "title": "Воля к смыслу",
+     "authors": [
+      "Виктор Франкл"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/4ccd2107bd0f8df9",
+     "title": "Сила воли",
+     "authors": [
+      "Келли Макгонигал"
      ],
      "publishedDate": "",
      "description": "",
@@ -3927,250 +3872,10 @@
      "totalPages": 0
     },
     {
-     "id": "novely-curated/806dc284ac5d8b06",
-     "title": "Как гибнут великие",
-     "authors": [
-      "Джим Коллинз"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/975835878b4e074d",
-     "title": "Антихрупкость",
-     "authors": [
-      "Нассим Николас Талеб"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/6d7a58139a136791",
-     "title": "7 навыков высокоэффективных людей",
-     "authors": [
-      "Стивен Кови"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/783bb86ed9cc98fb",
-     "title": "Маркетинг без бюджета",
-     "authors": [
-      "Игорь Манн"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/a3454ec8aeb82db1",
-     "title": "Пиши, сокращай",
-     "authors": [
-      "Максим Ильяхов"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/52c7187b002bada9",
-     "title": "Пять пороков команды",
-     "authors": [
-      "Патрик Ленсиони"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/08bc895c33a039cd",
-     "title": "Rework. Бизнес без предрассудков",
-     "authors": [
-      "Джейсон Фрайд"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/c02bd06b88e8e9d0",
-     "title": "Спроси маму",
-     "authors": [
-      "Роб Фитцпатрик"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/09121c2a02b73e01",
-     "title": "Фрикономика",
-     "authors": [
-      "Стивен Левитт"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/fb953cf3cbf1e65a",
-     "title": "Чёрный лебедь",
-     "authors": [
-      "Нассим Николас Талеб"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/bbb2bfed06b47c90",
-     "title": "Построенные навечно",
-     "authors": [
-      "Джим Коллинз"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/780f4f4ed9396e43",
-     "title": "Клиенты на всю жизнь",
-     "authors": [
-      "Карл Сьюэлл"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/4996bee7142e2078",
-     "title": "45 татуировок менеджера",
-     "authors": [
-      "Максим Батырев"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/0cb38aa7fefb3432",
-     "title": "Начни с «Зачем?»",
-     "authors": [
-      "Саймон Синек"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/2e7d4420c87c7e13",
-     "title": "Scrum. Революционный метод управления проектами",
-     "authors": [
-      "Джефф Сазерленд"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
      "id": "novely-curated/096ae32eae4b4d88",
      "title": "Думай и богатей",
      "authors": [
       "Наполеон Хилл"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/501bdeced04e556d",
-     "title": "Фиолетовая корова",
-     "authors": [
-      "Сет Годин"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/e3a6d56994b9c43e",
-     "title": "Принципы",
-     "authors": [
-      "Рэй Далио"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/efdc7bef813a24ca",
-     "title": "Жёсткий менеджмент",
-     "authors": [
-      "Дэн Кеннеди"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/5a20aec0a8fa4076",
-     "title": "Продавец обуви",
-     "authors": [
-      "Фил Найт"
-     ],
-     "publishedDate": "",
-     "description": "",
-     "isbn": "",
-     "coverURL": "",
-     "totalPages": 0
-    },
-    {
-     "id": "novely-curated/038528af95378cd5",
-     "title": "Переговоры без поражения",
-     "authors": [
-      "Роджер Фишер"
      ],
      "publishedDate": "",
      "description": "",
@@ -4191,10 +3896,250 @@
      "totalPages": 0
     },
     {
+     "id": "novely-curated/fb953cf3cbf1e65a",
+     "title": "Чёрный лебедь",
+     "authors": [
+      "Нассим Николас Талеб"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/fa41140acfda7d0c",
+     "title": "Маркетинг от А до Я",
+     "authors": [
+      "Филип Котлер"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/559e05d50f57e473",
+     "title": "Бизнес с нуля",
+     "authors": [
+      "Эрик Рис"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/806dc284ac5d8b06",
+     "title": "Как гибнут великие",
+     "authors": [
+      "Джим Коллинз"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
      "id": "novely-curated/46657c154b402d00",
      "title": "От нуля к единице",
      "authors": [
       "Питер Тиль"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/038528af95378cd5",
+     "title": "Переговоры без поражения",
+     "authors": [
+      "Роджер Фишер"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/6d7a58139a136791",
+     "title": "7 навыков высокоэффективных людей",
+     "authors": [
+      "Стивен Кови"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/efdc7bef813a24ca",
+     "title": "Жёсткий менеджмент",
+     "authors": [
+      "Дэн Кеннеди"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/10fb235fbff87496",
+     "title": "Тайм-драйв",
+     "authors": [
+      "Глеб Архангельский"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/bbb2bfed06b47c90",
+     "title": "Построенные навечно",
+     "authors": [
+      "Джим Коллинз"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/b30e1512d9c121fd",
+     "title": "Самый богатый человек в Вавилоне",
+     "authors": [
+      "Джордж Клейсон"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/b0cafe5fe95fe18c",
+     "title": "Договориться не проблема",
+     "authors": [
+      "Крис Восс"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/37b9581e16e6614b",
+     "title": "Переход к голубому океану",
+     "authors": [
+      "Чан Ким"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/0cb38aa7fefb3432",
+     "title": "Начни с «Зачем?»",
+     "authors": [
+      "Саймон Синек"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/739f0f60c4a9fdff",
+     "title": "Эссенциализм",
+     "authors": [
+      "Грег Маккеон"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/5a20aec0a8fa4076",
+     "title": "Продавец обуви",
+     "authors": [
+      "Фил Найт"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/783bb86ed9cc98fb",
+     "title": "Маркетинг без бюджета",
+     "authors": [
+      "Игорь Манн"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/2e7d4420c87c7e13",
+     "title": "Scrum. Революционный метод управления проектами",
+     "authors": [
+      "Джефф Сазерленд"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/9a5f3eef65f19fe2",
+     "title": "Цель",
+     "authors": [
+      "Элияху Голдратт"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/09121c2a02b73e01",
+     "title": "Фрикономика",
+     "authors": [
+      "Стивен Левитт"
+     ],
+     "publishedDate": "",
+     "description": "",
+     "isbn": "",
+     "coverURL": "",
+     "totalPages": 0
+    },
+    {
+     "id": "novely-curated/df78c516b3ff367c",
+     "title": "Гении и аутсайдеры",
+     "authors": [
+      "Малкольм Гладуэлл"
      ],
      "publishedDate": "",
      "description": "",
